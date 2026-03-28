@@ -1,0 +1,123 @@
+﻿@model dynamic
+@{
+    ViewData["Title"] = "Bảng điều khiển Admin";
+}
+
+<div class="container mt-4">
+    <h2 class="mb-4"><i class="fa fa-tachometer-alt me-2 text-danger"></i>Bảng điều khiển Admin</h2>
+
+    <div class="row mb-4">
+        <div class="col-md-6">
+            <a href="/Admin/Orders" class="btn btn-danger w-100 py-3 shadow-sm border-0">
+                <i class="fa fa-shopping-cart fa-2x mb-2"></i><br />
+                <strong>QUẢN LÝ ĐƠN HÀNG</strong><br />
+                <small>(Duyệt đơn, Xóa đơn, Xem chi tiết)</small>
+            </a>
+        </div>
+        <div class="col-md-6">
+            <a href="/Admin/Products" class="btn btn-dark w-100 py-3 shadow-sm border-0">
+                <i class="fa fa-book fa-2x mb-2"></i><br />
+                <strong>QUẢN LÝ SẢN PHẨM</strong><br />
+                <small>(Thêm sách mới, Sửa giá, Xóa sách kho)</small>
+            </a>
+        </div>
+    </div>
+
+    <div class="row mb-4">
+        @* Ô TỔNG ĐƠN HÀNG - Nhấn vào để xem toàn bộ danh sách *@
+        <div class="col-md-4 mb-3">
+            <a href="/Admin/Orders" class="text-decoration-none">
+                <div class="card bg-primary text-white shadow-sm border-0 h-100 dashboard-card">
+                    <div class="card-body">
+                        <div class="d-flex justify-content-between align-items-center">
+                            <div>
+                                <h5 class="card-title opacity-75">Tổng đơn hàng</h5>
+                                <h2 class="fw-bold mb-0">@ViewBag.TotalOrders</h2>
+                            </div>
+                            <i class="fa fa-list-alt fa-3x opacity-25"></i>
+                        </div>
+                        <p class="mt-3 mb-0 small"><i class="fa fa-arrow-circle-right"></i> Xem danh sách đơn hàng</p>
+                    </div>
+                </div>
+            </a>
+        </div>
+
+        @* Ô DOANH THU THỰC TẾ - ĐÃ ĐỔI LINK SANG TRANG BIỂU ĐỒ *@
+        <div class="col-md-4 mb-3">
+            <a href="/Admin/RevenueReport" class="text-decoration-none">
+                <div class="card bg-success text-white shadow-sm border-0 h-100 dashboard-card">
+                    <div class="card-body">
+                        <div class="d-flex justify-content-between align-items-center">
+                            <div>
+                                <h5 class="card-title opacity-75">Doanh thu thực tế</h5>
+                                <h2 class="fw-bold mb-0">@((ViewBag.TotalRevenue ?? 0).ToString("N0"))đ</h2>
+                            </div>
+                            <i class="fa fa-chart-bar fa-3x opacity-25"></i>
+                        </div>
+                        <p class="mt-3 mb-0 small"><i class="fa fa-arrow-circle-right"></i> Xem biểu đồ doanh thu chi tiết</p>
+                    </div>
+                </div>
+            </a>
+        </div>
+    </div>
+
+    <div class="card border-0 shadow-sm mt-4">
+        <div class="card-header bg-white py-3">
+            <h5 class="mb-0 fw-bold text-dark"><i class="fa fa-history me-2"></i>Đơn hàng mới nhất</h5>
+        </div>
+        <div class="card-body p-0">
+            <div class="table-responsive">
+                <table class="table table-hover align-middle mb-0">
+                    <thead class="table-light">
+                        <tr>
+                            <th class="ps-3">Khách hàng</th>
+                            <th class="text-center">Tổng tiền</th>
+                            <th class="text-center">Trạng thái</th>
+                            <th class="text-center">Hành động</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @if (ViewBag.RecentOrders != null)
+                        {
+                            @foreach (var item in ViewBag.RecentOrders)
+                            {
+                                <tr>
+                                    <td class="ps-3">
+                                        <div class="fw-bold">@item.FullName</div>
+                                        <small class="text-muted">#@item.Id</small>
+                                    </td>
+                                    <td class="text-center text-danger fw-bold">@((item.TotalAmount ?? 0).ToString("N0"))đ</td>
+                                    <td class="text-center">
+                                        <span class="badge @(item.Status == "Thành công" ? "bg-success" : (item.Status == "Đang giao" ? "bg-primary" : "bg-warning text-dark"))">
+                                            @item.Status
+                                        </span>
+                                    </td>
+                                    <td class="text-center">
+                                        <a href="/Admin/OrderDetail/@item.Id" class="btn btn-sm btn-outline-secondary">Chi tiết</a>
+                                    </td>
+                                </tr>
+                            }
+                        }
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+</div>
+
+@* Style phụ trợ để Web nhìn xịn hơn *@
+<style>
+    .dashboard-card {
+        transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+        .dashboard-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.15) !important;
+            filter: brightness(1.05);
+        }
+
+    .text-decoration-none:hover {
+        color: white;
+    }
+</style>

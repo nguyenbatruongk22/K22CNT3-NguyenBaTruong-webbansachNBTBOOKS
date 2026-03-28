@@ -1,0 +1,84 @@
+﻿@{
+    ViewData["Title"] = "Thanh toán đơn hàng";
+}
+
+<div class="container my-5 text-center">
+    <div class="card shadow-lg border-0 mx-auto" style="max-width: 480px; border-radius: 20px; overflow: hidden;">
+
+        <div class="bg-danger py-4 text-white">
+            <h4 class="fw-bold mb-1">QUÉT MÃ THANH TOÁN</h4>
+            <div class="small opacity-75">Đơn hàng: #@DateTime.Now.ToString("yyyyMMddHHmmss")</div>
+        </div>
+
+        <div class="card-body p-4">
+            <div class="mb-4 bg-light py-3 rounded-4 border">
+                <div class="text-muted small fw-bold text-uppercase" style="letter-spacing: 1px;">Giao dịch hết hạn sau</div>
+                <div id="timer" class="display-5 fw-bold text-danger">15:00</div>
+            </div>
+
+            <div class="p-2 border rounded bg-white d-inline-block shadow-sm mb-4">
+                <img src="/images/books/QR.jpg"
+                     class="img-fluid"
+                     style="max-height: 350px; border-radius: 10px;"
+                     alt="Mã QR Chuyển Khoản">
+
+                <div id="expired-overlay" class="position-absolute top-0 start-0 w-100 h-100 d-none d-flex align-items-center justify-content-center rounded-4" style="background: rgba(255,255,255,0.9);">
+                    <div class="text-center">
+                        <i class="fa fa-clock fa-3x text-danger mb-2"></i>
+                        <div class="fw-bold text-danger">MÃ ĐÃ HẾT HẠN</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-start p-3 rounded-3 mb-3" style="background-color: #f9f9f9; border: 1px dashed #ccc;">
+                <div class="d-flex justify-content-between mb-2 border-bottom pb-2">
+                    <span class="text-muted">Số tiền cần trả:</span>
+                    <span class="fw-bold text-danger fs-5">@ViewBag.Total.ToString("N0")₫</span>
+                </div>
+                <div class="d-flex justify-content-between mb-2 border-bottom pb-2">
+                    <span class="text-muted">Nội dung:</span>
+                    <span class="fw-bold text-primary small">NBTBooks @ViewBag.FullName</span>
+                </div>
+                <div class="text-center mt-2">
+                    <small class="text-muted italic">* Vui lòng chụp lại màn hình sau khi chuyển khoản thành công.</small>
+                </div>
+            </div>
+        </div>
+
+        <div class="card-footer bg-white border-0 pb-4 px-4">
+            <button class="btn btn-success w-100 fw-bold py-3 mb-2 shadow-sm" onclick="confirmPayment()">
+                <i class="fa fa-check-circle me-2"></i> XÁC NHẬN ĐÃ CHUYỂN KHOẢN
+            </button>
+            <a href="/" class="btn btn-link text-muted text-decoration-none small">Quay lại trang chủ</a>
+        </div>
+    </div>
+</div>
+
+<script>
+    function confirmPayment() {
+        alert("Cảm ơn bạn! Hệ thống đang kiểm tra giao dịch. Chúng tôi sẽ liên hệ với bạn qua số điện thoại sớm nhất.");
+        window.location.href = "/";
+    }
+
+    // Cài đặt 15 phút (900 giây)
+    let totalSeconds = 900;
+    const timerElement = document.getElementById('timer');
+    const qrImage = document.getElementById('qr-image');
+    const overlay = document.getElementById('expired-overlay');
+
+    const countdown = setInterval(() => {
+        let minutes = Math.floor(totalSeconds / 60);
+        let seconds = totalSeconds % 60;
+
+        // Định dạng hiển thị 00:00
+        timerElement.innerHTML = (minutes < 10 ? '0' : '') + minutes + ":" + (seconds < 10 ? '0' : '') + seconds;
+
+        if (totalSeconds <= 0) {
+            clearInterval(countdown);
+            // Hiệu ứng khi hết giờ
+            qrImage.style.filter = "grayscale(100%) blur(2px)";
+            overlay.classList.remove('d-none');
+        }
+        totalSeconds--;
+    }, 1000);
+</script>

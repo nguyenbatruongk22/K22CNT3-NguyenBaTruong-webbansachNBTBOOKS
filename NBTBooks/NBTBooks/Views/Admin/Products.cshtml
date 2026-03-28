@@ -1,0 +1,37 @@
+﻿@model List<NBTBooks.Models.Book>
+
+<div class="container mt-4">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <h3><i class="fa fa-warehouse text-danger me-2"></i>Quản lý kho sách</h3>
+        <a href="/Admin/CreateProduct" class="btn btn-success"><i class="fa fa-plus"></i> Thêm sách mới</a>
+    </div>
+
+    <table class="table table-hover border bg-white shadow-sm">
+        <thead class="table-dark">
+            <tr>
+                <th>Ảnh</th>
+                <th>Tên sách</th>
+                <th>Giá bán</th>
+                <th>Thao tác</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var item in Model)
+            {
+                <tr>
+                    <td><img src="@item.ImageUrl" width="50" height="70" style="object-fit:cover"></td>
+                    <td class="fw-bold">@item.Title</td>
+                    <td class="text-danger fw-bold">@item.Price.ToString("N0")đ</td>
+                    <td>
+                        <a href="/Admin/EditProduct/@item.Id" class="btn btn-sm btn-outline-primary">
+                            <i class="fa fa-edit"></i>
+                        </a>
+                        <a href="/Admin/DeleteProduct/@item.Id" class="btn btn-sm btn-outline-danger" title="Xóa" onclick="return confirm('Xóa sách này khỏi kho?')">
+                            <i class="fa fa-trash"></i>
+                        </a>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>

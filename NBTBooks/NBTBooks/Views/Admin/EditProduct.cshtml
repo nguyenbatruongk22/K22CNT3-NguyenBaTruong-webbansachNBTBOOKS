@@ -1,0 +1,56 @@
+﻿@model NBTBooks.Models.Book
+@{
+    ViewData["Title"] = "Chỉnh sửa sách";
+}
+
+<div class="container mt-4">
+    <div class="d-flex justify-content-between align-items-center mb-3">
+        <h4><i class="fa fa-edit me-2 text-primary"></i>Chỉnh sửa thông tin sách</h4>
+        <a href="/Admin/Products" class="btn btn-outline-secondary btn-sm">Quay lại danh sách</a>
+    </div>
+    <hr />
+
+    <form asp-action="EditProduct" method="post" class="row g-3 shadow-sm p-4 bg-white rounded border-top border-3 border-primary">
+        @* CỰC KỲ QUAN TRỌNG: Phải có Id ẩn để biết đang sửa cuốn nào *@
+        <input type="hidden" asp-for="Id" />
+
+        <div class="col-md-6">
+            <label class="form-label fw-bold">Tên sách</label>
+            <input asp-for="Title" class="form-control" required />
+        </div>
+        <div class="col-md-3">
+            <label class="form-label fw-bold">Giá bán hiện tại (VNĐ)</label>
+            <input asp-for="Price" type="number" class="form-control" required />
+        </div>
+        <div class="col-md-3">
+            <label class="form-label fw-bold">Giá cũ (Để tính % giảm)</label>
+            <input asp-for="OldPrice" type="number" class="form-control" />
+        </div>
+        <div class="col-md-6">
+            <label class="form-label fw-bold">Link ảnh (ImageUrl)</label>
+            <input asp-for="ImageUrl" class="form-control" />
+            <div class="mt-2 text-center">
+                <img src="@Model.ImageUrl" style="height: 100px; object-fit: cover;" class="rounded border shadow-sm" onerror="this.src='/images/no-image.png'" />
+            </div>
+        </div>
+        <div class="col-md-6">
+            <label class="form-label fw-bold">Phân loại (Type)</label>
+            <select asp-for="Type" class="form-select">
+                <option value="Normal">Mặc định</option>
+                <option value="FlashSale">Flash Sale (Bán chạy)</option>
+                <option value="BestSeller">Best Seller (Nổi bật)</option>
+                <option value="NewRelease">New Release (Mới về)</option>
+            </select>
+        </div>
+        <div class="col-12">
+            <label class="form-label fw-bold">Mô tả ngắn</label>
+            <textarea asp-for="Description" class="form-control" rows="3"></textarea>
+        </div>
+
+        <div class="col-12 mt-4 text-center">
+            <button type="submit" class="btn btn-primary px-5 py-2 fw-bold">
+                <i class="fa fa-save me-2"></i>Cập nhật thay đổi
+            </button>
+        </div>
+    </form>
+</div>

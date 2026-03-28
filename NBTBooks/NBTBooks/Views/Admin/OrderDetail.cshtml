@@ -1,0 +1,28 @@
+﻿@model NBTBooks.Models.Order
+<div class="container mt-4">
+    <h3>Chi tiết đơn hàng #@Model.Id</h3>
+    <div class="card p-3 shadow-sm">
+        <p><strong>Khách hàng:</strong> @Model.FullName</p>
+        <p><strong>Địa chỉ:</strong> @Model.Address</p>
+        <hr />
+        <h5>Danh sách sách đã mua:</h5>
+        <table class="table">
+            <thead>
+                <tr><th>Tên sách</th><th>Số lượng</th><th>Đơn giá</th><th>Thành tiền</th></tr>
+            </thead>
+            <tbody>
+                @foreach (var item in Model.OrderItems)
+                {
+                    <tr>
+                        <td>@item.Title</td>
+                        <td>@item.Quantity</td>
+                        <td>@item.Price?.ToString("N0")đ</td>
+                        <td>@((item.Price * item.Quantity)?.ToString("N0"))đ</td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+        <h4 class="text-danger">Tổng cộng: ((@Model.TotalAmount?.ToString("N0"))đ</h4>
+    </div>
+    <a href="/Admin/Orders" class="btn btn-secondary mt-3">Quay lại danh sách</a>
+</div>

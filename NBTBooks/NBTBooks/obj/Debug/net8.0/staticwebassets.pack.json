@@ -1,0 +1,409 @@
+{
+  "Files": [
+    {
+      "Id": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\NBTBooks.bundle.scp.css",
+      "PackagePath": "staticwebassets\\NBTBooks.bundle.scp.css"
+    },
+    {
+      "Id": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\css\\nbt-style.css",
+      "PackagePath": "staticwebassets\\css\\nbt-style.css"
+    },
+    {
+      "Id": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\css\\site.css",
+      "PackagePath": "staticwebassets\\css\\site.css"
+    },
+    {
+      "Id": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\favicon.ico",
+      "PackagePath": "staticwebassets\\favicon.ico"
+    },
+    {
+      "Id": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\images\\books\\AIthucchien.jpg",
+      "PackagePath": "staticwebassets\\images\\books\\AIthucchien.jpg"
+    },
+    {
+      "Id": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\images\\books\\QR.jpg",
+      "PackagePath": "staticwebassets\\images\\books\\QR.jpg"
+    },
+    {
+      "Id": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\images\\books\\bachdahanh.webp",
+      "PackagePath": "staticwebassets\\images\\books\\bachdahanh.webp"
+    },
+    {
+      "Id": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\images\\books\\baivietmoi.jpeg",
+      "PackagePath": "staticwebassets\\images\\books\\baivietmoi.jpeg"
+    },
+    {
+      "Id": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\images\\books\\banner.png",
+      "PackagePath": "staticwebassets\\images\\books\\banner.png"
+    },
+    {
+      "Id": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\images\\books\\canh-buom-nau-thou-ay.webp",
+      "PackagePath": "staticwebassets\\images\\books\\canh-buom-nau-thou-ay.webp"
+    },
+    {
+      "Id": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\images\\books\\contho.jpg",
+      "PackagePath": "staticwebassets\\images\\books\\contho.jpg"
+    },
+    {
+      "Id": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\images\\books\\diemlanhnhungloitientrituyetdi.webp",
+      "PackagePath": "staticwebassets\\images\\books\\diemlanhnhungloitientrituyetdi.webp"
+    },
+    {
+      "Id": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\images\\books\\haidt.jpg",
+      "PackagePath": "staticwebassets\\images\\books\\haidt.jpg"
+    },
+    {
+      "Id": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\images\\books\\hieusach.webp",
+      "PackagePath": "staticwebassets\\images\\books\\hieusach.webp"
+    },
+    {
+      "Id": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\images\\books\\hoi-chung-e-new-01.webp",
+      "PackagePath": "staticwebassets\\images\\books\\hoi-chung-e-new-01.webp"
+    },
+    {
+      "Id": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\images\\books\\ieltsacademy.png",
+      "PackagePath": "staticwebassets\\images\\books\\ieltsacademy.png"
+    },
+    {
+      "Id": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\images\\books\\ieltscaptoc.jpg",
+      "PackagePath": "staticwebassets\\images\\books\\ieltscaptoc.jpg"
+    },
+    {
+      "Id": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\images\\books\\ieltschonguoimoi.jpeg",
+      "PackagePath": "staticwebassets\\images\\books\\ieltschonguoimoi.jpeg"
+    },
+    {
+      "Id": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\images\\books\\kanae.png",
+      "PackagePath": "staticwebassets\\images\\books\\kanae.png"
+    },
+    {
+      "Id": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\images\\books\\keigo.webp",
+      "PackagePath": "staticwebassets\\images\\books\\keigo.webp"
+    },
+    {
+      "Id": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\images\\books\\khuvuon.webp",
+      "PackagePath": "staticwebassets\\images\\books\\khuvuon.webp"
+    },
+    {
+      "Id": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\images\\books\\kimcactu01.webp",
+      "PackagePath": "staticwebassets\\images\\books\\kimcactu01.webp"
+    },
+    {
+      "Id": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\images\\books\\king.jpg",
+      "PackagePath": "staticwebassets\\images\\books\\king.jpg"
+    },
+    {
+      "Id": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\images\\books\\logo.png",
+      "PackagePath": "staticwebassets\\images\\books\\logo.png"
+    },
+    {
+      "Id": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\images\\books\\matngu.jpg",
+      "PackagePath": "staticwebassets\\images\\books\\matngu.jpg"
+    },
+    {
+      "Id": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\images\\books\\miengngonhanoi1.webp",
+      "PackagePath": "staticwebassets\\images\\books\\miengngonhanoi1.webp"
+    },
+    {
+      "Id": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\images\\books\\nhagiakim.webp",
+      "PackagePath": "staticwebassets\\images\\books\\nhagiakim.webp"
+    },
+    {
+      "Id": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\images\\books\\nhungkenguocdoi.png",
+      "PackagePath": "staticwebassets\\images\\books\\nhungkenguocdoi.png"
+    },
+    {
+      "Id": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\images\\books\\nvdia.jpg",
+      "PackagePath": "staticwebassets\\images\\books\\nvdia.jpg"
+    },
+    {
+      "Id": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\images\\books\\rapron.webp",
+      "PackagePath": "staticwebassets\\images\\books\\rapron.webp"
+    },
+    {
+      "Id": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\images\\books\\rongngam.png",
+      "PackagePath": "staticwebassets\\images\\books\\rongngam.png"
+    },
+    {
+      "Id": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\images\\books\\sachmoiphathanh.jpg",
+      "PackagePath": "staticwebassets\\images\\books\\sachmoiphathanh.jpg"
+    },
+    {
+      "Id": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\images\\books\\salem.png",
+      "PackagePath": "staticwebassets\\images\\books\\salem.png"
+    },
+    {
+      "Id": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\images\\books\\theheloau.jpg",
+      "PackagePath": "staticwebassets\\images\\books\\theheloau.jpg"
+    },
+    {
+      "Id": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\images\\books\\theshining.webp",
+      "PackagePath": "staticwebassets\\images\\books\\theshining.webp"
+    },
+    {
+      "Id": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\images\\books\\thutoi01.webp",
+      "PackagePath": "staticwebassets\\images\\books\\thutoi01.webp"
+    },
+    {
+      "Id": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\images\\books\\tiengnui.webp",
+      "PackagePath": "staticwebassets\\images\\books\\tiengnui.webp"
+    },
+    {
+      "Id": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\images\\books\\tinh-yeu-bo-xit-400-x-400-px.webp",
+      "PackagePath": "staticwebassets\\images\\books\\tinh-yeu-bo-xit-400-x-400-px.webp"
+    },
+    {
+      "Id": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\images\\books\\tuyenthangdaihoc.png",
+      "PackagePath": "staticwebassets\\images\\books\\tuyenthangdaihoc.png"
+    },
+    {
+      "Id": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\js\\site.js",
+      "PackagePath": "staticwebassets\\js\\site.js"
+    },
+    {
+      "Id": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\LICENSE",
+      "PackagePath": "staticwebassets\\lib\\bootstrap"
+    },
+    {
+      "Id": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css"
+    },
+    {
+      "Id": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map"
+    },
+    {
+      "Id": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css"
+    },
+    {
+      "Id": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map"
+    },
+    {
+      "Id": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css"
+    },
+    {
+      "Id": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map"
+    },
+    {
+      "Id": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css"
+    },
+    {
+      "Id": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map"
+    },
+    {
+      "Id": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css"
+    },
+    {
+      "Id": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map"
+    },
+    {
+      "Id": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css"
+    },
+    {
+      "Id": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map"
+    },
+    {
+      "Id": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css"
+    },
+    {
+      "Id": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map"
+    },
+    {
+      "Id": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css"
+    },
+    {
+      "Id": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map"
+    },
+    {
+      "Id": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css"
+    },
+    {
+      "Id": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map"
+    },
+    {
+      "Id": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css"
+    },
+    {
+      "Id": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map"
+    },
+    {
+      "Id": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css"
+    },
+    {
+      "Id": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map"
+    },
+    {
+      "Id": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css"
+    },
+    {
+      "Id": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map"
+    },
+    {
+      "Id": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css"
+    },
+    {
+      "Id": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css.map"
+    },
+    {
+      "Id": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css"
+    },
+    {
+      "Id": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map"
+    },
+    {
+      "Id": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css"
+    },
+    {
+      "Id": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map"
+    },
+    {
+      "Id": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js"
+    },
+    {
+      "Id": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map"
+    },
+    {
+      "Id": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map"
+    },
+    {
+      "Id": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js"
+    },
+    {
+      "Id": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map"
+    },
+    {
+      "Id": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js"
+    },
+    {
+      "Id": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map"
+    },
+    {
+      "Id": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js"
+    },
+    {
+      "Id": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js.map"
+    },
+    {
+      "Id": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map"
+    },
+    {
+      "Id": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\LICENSE.txt"
+    },
+    {
+      "Id": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js"
+    },
+    {
+      "Id": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js"
+    },
+    {
+      "Id": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\lib\\jquery-validation\\LICENSE.md",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\LICENSE.md"
+    },
+    {
+      "Id": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.js"
+    },
+    {
+      "Id": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.min.js"
+    },
+    {
+      "Id": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.js"
+    },
+    {
+      "Id": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.min.js"
+    },
+    {
+      "Id": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\lib\\jquery\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery\\LICENSE.txt"
+    },
+    {
+      "Id": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\lib\\jquery\\dist\\jquery.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.js"
+    },
+    {
+      "Id": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.js"
+    },
+    {
+      "Id": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\lib\\jquery\\dist\\jquery.min.map",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.map"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.NBTBooks.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.NBTBooks.props",
+      "PackagePath": "build\\NBTBooks.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.NBTBooks.props",
+      "PackagePath": "buildMultiTargeting\\NBTBooks.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.NBTBooks.props",
+      "PackagePath": "buildTransitive\\NBTBooks.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

@@ -1,0 +1,55 @@
+﻿@model NBTBooks.Models.Order
+@{
+    ViewData["Title"] = "Chi tiết đơn hàng #" + Model.Id;
+}
+
+<div class="container mt-4">
+    <div class="card shadow-sm border-0">
+        <div class="card-header bg-danger text-white">
+            <h4 class="mb-0">Chi tiết đơn hàng #@Model.Id</h4>
+        </div>
+        <div class="card-body">
+            <div class="row mb-4">
+                <div class="col-md-6">
+                    <h5>Thông tin giao hàng</h5>
+                    <p><strong>Người nhận:</strong> @Model.FullName</p>
+                    <p><strong>Số điện thoại:</strong> @Model.Phone</p>
+                    <p><strong>Địa chỉ:</strong> @Model.Address</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <h5>Trạng thái: <span class="badge bg-primary">@Model.Status</span></h5>
+                    <p>Ngày đặt: @Model.OrderDate?.ToString("dd/MM/yyyy HH:mm")</p>
+                </div>
+            </div>
+
+            <table class="table table-bordered">
+                <thead class="table-light">
+                    <tr>
+                        <th>Sản phẩm</th>
+                        <th class="text-center">Số lượng</th>
+                        <th class="text-end">Đơn giá</th>
+                        <th class="text-end">Thành tiền</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var item in Model.OrderItems)
+                    {
+                        <tr>
+                            <td>@item.Title</td>
+                            <td class="text-center">@item.Quantity</td>
+                            <td class="text-end">@((item.Price ?? 0).ToString("N0"))đ</td>
+                            <td class="text-end fw-bold">@(((item.Price ?? 0) * (item.Quantity ?? 0)).ToString("N0"))đ</td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+
+            <h3 class="text-end text-danger mt-3">
+                Tổng cộng: @((Model.TotalAmount ?? 0).ToString("N0"))đ
+            </h3>
+        </div>
+        <div class="card-footer bg-white">
+            <a href="/Account/Orders" class="btn btn-outline-secondary">Quay lại danh sách</a>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,81 @@
+﻿@model List<NBTBooks.Models.Order>
+
+<div class="container mt-4">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <h3><i class="fa fa-clipboard-list me-2 text-danger"></i>Quản lý Đơn hàng</h3>
+        <a href="/Admin/Dashboard" class="btn btn-outline-secondary btn-sm">Quay lại Dashboard</a>
+    </div>
+
+    <div class="table-responsive shadow-sm rounded">
+        <table class="table table-hover align-middle border">
+            <thead class="table-dark">
+                <tr>
+                    <th style="width: 80px;">Mã đơn</th>
+                    <th>Khách hàng & Sản phẩm</th>
+                    <th>Tổng tiền</th>
+                    <th style="width: 250px;">Trạng thái</th>
+                    <th style="width: 150px;">Hành động</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var o in Model)
+                {
+                    <tr>
+                        <td class="fw-bold">#@o.Id</td>
+                        <td>
+                            <div class="fw-bold text-uppercase">@o.FullName</div>
+                            <small class="text-muted d-block mb-2"><i class="fa fa-phone fa-sm me-1"></i>@o.Phone</small>
+
+                            @* --- ĐOẠN HIỆN TÊN SẢN PHẨM --- *@
+                            <div class="p-2 bg-light rounded border-start border-3 border-danger shadow-sm" style="font-size: 0.85rem;">
+                                @if (o.OrderItems != null && o.OrderItems.Any())
+                                {
+                                    @foreach (var item in o.OrderItems)
+                                    {
+                                        <div class="text-dark">
+                                            <i class="fa fa-book me-1 text-secondary"></i>
+                                            @item.Title <span class="badge bg-secondary ms-1">x@item.Quantity</span>
+                                        </div>
+                                    }
+                                }
+                                else
+                                {
+                                    <span class="text-muted italic">Không có dữ liệu SP</span>
+                                }
+                            </div>
+                        </td>
+                        @* ĐÃ SỬA LỖI ĐỊNH DẠNG TIỀN Ở ĐÂY *@
+                        <td class="text-danger fw-bold">@((o.TotalAmount ?? 0).ToString("N0"))đ</td>
+                        <td>
+                            <form asp-action="UpdateOrderStatus" method="post" class="d-flex gap-1">
+                                <input type="hidden" name="orderId" value="@o.Id" />
+                                <select name="status" class="form-select form-select-sm border-danger">
+                                    <option selected disabled>@o.Status</option>
+                                    <option value="Chờ xác nhận">Chờ xác nhận</option>
+                                    <option value="Đang giao">Đang giao</option>
+                                    <option value="Thành công">Thành công</option>
+                                    <option value="Đã hủy">Đã hủy</option>
+                                </select>
+                                <button type="submit" class="btn btn-sm btn-danger">Lưu</button>
+                            </form>
+                        </td>
+                        <td>
+                            <div class="btn-group">
+                                <a href="/Admin/OrderDetail/@o.Id" class="btn btn-sm btn-outline-info" title="Xem chi tiết">
+                                    <i class="fa fa-eye"></i> Xem
+                                </a>
+
+                                <a href="/Admin/DeleteOrder/@o.Id"
+                                   class="btn btn-sm btn-outline-danger"
+                                   onclick="return confirm('Xóa đơn hàng #@o.Id này?')"
+                                   title="Xóa đơn hàng">
+                                    <i class="fa fa-trash"></i>
+                                </a>
+                            </div>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+</div>

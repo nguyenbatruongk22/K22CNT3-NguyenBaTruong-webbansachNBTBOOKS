@@ -1,0 +1,96 @@
+﻿@model List<NBTBooks.Models.Order>
+@{
+    ViewData["Title"] = "Lịch sử mua hàng";
+}
+
+<div class="container mt-5">
+    <h2 class="mb-4"><i class="fa fa-box-open me-2 text-danger"></i>Lịch sử mua hàng</h2>
+
+    @if (Model == null || !Model.Any())
+    {
+        <div class="alert alert-info shadow-sm">
+            Bạn chưa có đơn hàng nào. <a href="/" class="alert-link">Mua sắm ngay!</a>
+        </div>
+    }
+    else
+    {
+        <div class="table-responsive shadow-sm rounded border">
+            <table class="table table-hover align-middle mb-0 text-center">
+                <thead class="table-danger">
+                    <tr>
+                        <th style="min-width: 250px;" class="text-start">Sản phẩm</th>
+                        <th>Ngày đặt</th>
+                        <th>Người nhận</th>
+                        <th>Tổng tiền</th>
+                        <th>Trạng thái</th>
+                        <th>Thao tác</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var item in Model)
+                    {
+                        <tr>
+                            <td class="text-start">
+                                @* 1. Mã đơn hàng *@
+                                <div class="fw-bold text-muted small mb-2">Đơn hàng #@item.Id</div>
+
+                                @* 2. Danh sách sản phẩm *@
+                                @if (item.OrderItems != null && item.OrderItems.Any())
+                                {
+                                    @foreach (var detail in item.OrderItems)
+                                    {
+                                        <div class="fw-normal text-dark mb-1" style="font-size: 0.9rem;">
+                                            <i class="fa fa-book me-1 text-secondary"></i> @detail.Title
+                                            <span class="text-muted small">x@detail.Quantity</span>
+                                        </div>
+                                    }
+                                }
+                                else
+                                {
+                                    <span class="text-muted fw-normal small italic">Không có dữ liệu chi tiết</span>
+                                }
+                            </td>
+
+                            @* Sửa lỗi thiếu thẻ </td> và format ngày tháng *@
+                            <td>@((item.OrderDate ?? DateTime.Now).ToString("dd/MM/yyyy HH:mm"))</td>
+
+                            <td>
+                                <div class="fw-bold">@(item.FullName ?? "N/A")</div>
+                                <small class="text-muted">@(item.Phone ?? "")</small>
+                            </td>
+
+                            @* Định dạng tiền tệ an toàn *@
+                            <td class="text-danger fw-bold">@((item.TotalAmount ?? 0).ToString("N0"))đ</td>
+
+                            <td>
+                                @if (item.Status == "Chờ xác nhận")
+                                {
+                                    <span class="badge bg-warning text-dark"><i class="fa fa-clock me-1"></i>Chờ xác nhận</span>
+                                }
+                                else if (item.Status == "Đang giao")
+                                {
+                                    <span class="badge bg-primary"><i class="fa fa-truck me-1"></i>Đang giao</span>
+                                }
+                                else if (item.Status == "Thành công")
+                                {
+                                    <span class="badge bg-success"><i class="fa fa-check me-1"></i>Thành công</span>
+                                }
+                                else
+                                {
+                                    <span class="badge bg-secondary">@item.Status</span>
+                                }
+                            </td>
+
+                            <td>
+                                @* --- NÚT CHI TIẾT ĐÃ KÍCH HOẠT --- *@
+                                <a href="/Account/OrderDetail/@item.Id" class="btn btn-sm btn-outline-dark">
+                                    <i class="fa fa-eye me-1"></i>Chi tiết
+                                </a>
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    }
+</div>

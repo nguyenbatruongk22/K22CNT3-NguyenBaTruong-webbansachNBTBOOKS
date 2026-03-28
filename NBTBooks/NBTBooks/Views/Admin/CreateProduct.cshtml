@@ -1,0 +1,27 @@
+﻿@model NBTBooks.Models.Book
+<div class="container mt-4">
+    <h4>Thêm sách mới vào kho</h4>
+    <hr />
+    <form asp-action="CreateProduct" method="post" class="row g-3 shadow-sm p-4 bg-white rounded">
+        <div class="col-md-6">
+            <label class="form-label">Tên sách</label>
+            <input asp-for="Title" class="form-control" placeholder="Nhập tên sách..." required />
+        </div>
+        <div class="col-md-6">
+            <label class="form-label">Giá bán (VNĐ)</label>
+            <input asp-for="Price" type="number" class="form-control" required />
+        </div>
+        <div class="col-md-6">
+            <label class="form-label">Link ảnh (ImageUrl)</label>
+            <input asp-for="ImageUrl" class="form-control" placeholder="/images/books/ten-file.jpg" />
+        </div>
+        <div class="col-md-6">
+            <label class="form-label">Loại sách (Type)</label>
+            <input asp-for="Type" class="form-control" placeholder="Ví dụ: Bán chạy, Mới..." />
+        </div>
+        <div class="col-12">
+            <button type="submit" class="btn btn-danger px-5">Lưu vào kho</button>
+            <a href="/Admin/Products" class="btn btn-outline-secondary">Quay lại</a>
+        </div>
+    </form>
+</div>

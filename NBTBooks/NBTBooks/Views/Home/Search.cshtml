@@ -1,0 +1,30 @@
+﻿@model List<NBTBooks.Models.Book>
+
+<div class="container my-5">
+    <h3 class="mb-4">Kết quả tìm kiếm cho: <span class="text-danger">"@ViewBag.SearchQuery"</span></h3>
+    <hr />
+
+    @if (Model.Any())
+    {
+        <div class="row row-cols-2 row-cols-md-5 g-4">
+            @foreach (var book in Model)
+            {
+                <div class="col">
+                    <div class="card h-100 book-card shadow-sm p-2">
+                        <div class="book-img-container" style="height:180px; display:flex; align-items:center; justify-content:center;">
+                            <img src="@book.ImageUrl" class="img-fluid" style="max-height:100%; object-fit:contain;">
+                        </div>
+                        <div class="card-body p-2">
+                            <h6 class="fw-bold small text-dark" style="height:40px; overflow:hidden;">@book.Title</h6>
+                            <div class="text-danger fw-bold">@book.Price.ToString("N0")₫</div>
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+    }
+    else
+    {
+        <div class="alert alert-warning">Rất tiếc, không tìm thấy sản phẩm nào phù hợp với từ khóa của bạn.</div>
+    }
+</div>

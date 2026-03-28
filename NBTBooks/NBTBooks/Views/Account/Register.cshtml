@@ -1,0 +1,71 @@
+﻿<div class="container my-5">
+    <div class="row justify-content-center">
+        <div class="col-md-6">
+            <div class="card shadow border-0 p-4" style="border-radius: 15px;">
+                <div class="text-center mb-4">
+                    <h3 class="fw-bold text-primary">TẠO TÀI KHOẢN</h3>
+                    <p class="text-muted small">Trở thành thành viên của NBTBooks để nhận nhiều ưu đãi</p>
+                </div>
+
+                <form action="/Account/ProcessRegister" method="post">
+                    <div class="mb-3">
+                        <label class="form-label small fw-bold">Họ và tên</label>
+                        <input type="text" name="fullName" class="form-control" placeholder="Nguyễn Văn A" required>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label small fw-bold">Email</label>
+                        <input type="email" name="email" class="form-control" placeholder="example@gmail.com" required>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label small fw-bold">Tên đăng nhập</label>
+                        <input type="text" name="username" class="form-control" required>
+                    </div>
+
+                    <div class="row mb-3">
+                        <div class="col">
+                            <label class="form-label small fw-bold">Mật khẩu</label>
+                            <input type="password" name="password" class="form-control" required>
+                        </div>
+                        <div class="col">
+                            <label class="form-label small fw-bold">Xác nhận mật khẩu</label>
+                            <input type="password" name="confirmPassword" class="form-control" required>
+                        </div>
+                    </div>
+
+                    <div class="form-check mb-4 small">
+                        <input type="checkbox" class="form-check-input" id="terms" required>
+                        <label class="form-check-label" for="terms">Tôi đồng ý với điều khoản sử dụng</label>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary w-100 fw-bold py-2 shadow-sm">ĐĂNG KÝ NGAY</button>
+                </form>
+
+                <div class="text-center mt-4">
+                    <p class="text-muted small">
+                        Đã có tài khoản?
+                        <a href="/Account/Login" class="text-primary fw-bold text-decoration-none">Đăng nhập tại đây</a>
+                    </p>
+                </div>
+                <script>
+                    $(document).ready(function() {
+                        // Lấy tham số email từ URL
+                        const urlParams = new URLSearchParams(window.location.search);
+                        const emailFromUrl = urlParams.get('email');
+
+                        // Nếu có email, tự động điền vào ô nhập Email của form đăng ký
+                        if (emailFromUrl) {
+                            // Ông kiểm tra xem ô input Email trong form đăng ký của ông có name hoặc id là gì
+                            // Ví dụ nếu là name="Email" thì dùng:
+                            $("input[name='Email']").val(emailFromUrl);
+
+                            // Nếu là asp-for="Email" thường nó sẽ sinh ra id="Email"
+                            $("#Email").val(emailFromUrl);
+                        }
+                    });
+                </script>
+            </div>
+        </div>
+    </div>
+</div>

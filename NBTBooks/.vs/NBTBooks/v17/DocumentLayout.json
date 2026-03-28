@@ -1,0 +1,629 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\T\u1ED1t Nghi\u1EC7p\\NBTBooks\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B5D961CD-ACE5-4463-89CF-18BC0493B0EF}|NBTBooks\\NBTBooks.csproj|d:\\t\u1ED1t nghi\u1EC7p\\nbtbooks\\nbtbooks\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5D961CD-ACE5-4463-89CF-18BC0493B0EF}|NBTBooks\\NBTBooks.csproj|solutionrelative:nbtbooks\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5D961CD-ACE5-4463-89CF-18BC0493B0EF}|NBTBooks\\NBTBooks.csproj|d:\\t\u1ED1t nghi\u1EC7p\\nbtbooks\\nbtbooks\\views\\book\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B5D961CD-ACE5-4463-89CF-18BC0493B0EF}|NBTBooks\\NBTBooks.csproj|solutionrelative:nbtbooks\\views\\book\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5D961CD-ACE5-4463-89CF-18BC0493B0EF}|NBTBooks\\NBTBooks.csproj|d:\\t\u1ED1t nghi\u1EC7p\\nbtbooks\\nbtbooks\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B5D961CD-ACE5-4463-89CF-18BC0493B0EF}|NBTBooks\\NBTBooks.csproj|solutionrelative:nbtbooks\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5D961CD-ACE5-4463-89CF-18BC0493B0EF}|NBTBooks\\NBTBooks.csproj|d:\\t\u1ED1t nghi\u1EC7p\\nbtbooks\\nbtbooks\\views\\author\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B5D961CD-ACE5-4463-89CF-18BC0493B0EF}|NBTBooks\\NBTBooks.csproj|solutionrelative:nbtbooks\\views\\author\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5D961CD-ACE5-4463-89CF-18BC0493B0EF}|NBTBooks\\NBTBooks.csproj|d:\\t\u1ED1t nghi\u1EC7p\\nbtbooks\\nbtbooks\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5D961CD-ACE5-4463-89CF-18BC0493B0EF}|NBTBooks\\NBTBooks.csproj|solutionrelative:nbtbooks\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5D961CD-ACE5-4463-89CF-18BC0493B0EF}|NBTBooks\\NBTBooks.csproj|d:\\t\u1ED1t nghi\u1EC7p\\nbtbooks\\nbtbooks\\views\\account\\orders.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B5D961CD-ACE5-4463-89CF-18BC0493B0EF}|NBTBooks\\NBTBooks.csproj|solutionrelative:nbtbooks\\views\\account\\orders.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5D961CD-ACE5-4463-89CF-18BC0493B0EF}|NBTBooks\\NBTBooks.csproj|d:\\t\u1ED1t nghi\u1EC7p\\nbtbooks\\nbtbooks\\views\\account\\orderdetail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B5D961CD-ACE5-4463-89CF-18BC0493B0EF}|NBTBooks\\NBTBooks.csproj|solutionrelative:nbtbooks\\views\\account\\orderdetail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5D961CD-ACE5-4463-89CF-18BC0493B0EF}|NBTBooks\\NBTBooks.csproj|d:\\t\u1ED1t nghi\u1EC7p\\nbtbooks\\nbtbooks\\models\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5D961CD-ACE5-4463-89CF-18BC0493B0EF}|NBTBooks\\NBTBooks.csproj|solutionrelative:nbtbooks\\models\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5D961CD-ACE5-4463-89CF-18BC0493B0EF}|NBTBooks\\NBTBooks.csproj|d:\\t\u1ED1t nghi\u1EC7p\\nbtbooks\\nbtbooks\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5D961CD-ACE5-4463-89CF-18BC0493B0EF}|NBTBooks\\NBTBooks.csproj|solutionrelative:nbtbooks\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5D961CD-ACE5-4463-89CF-18BC0493B0EF}|NBTBooks\\NBTBooks.csproj|d:\\t\u1ED1t nghi\u1EC7p\\nbtbooks\\nbtbooks\\models\\banner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5D961CD-ACE5-4463-89CF-18BC0493B0EF}|NBTBooks\\NBTBooks.csproj|solutionrelative:nbtbooks\\models\\banner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5D961CD-ACE5-4463-89CF-18BC0493B0EF}|NBTBooks\\NBTBooks.csproj|d:\\t\u1ED1t nghi\u1EC7p\\nbtbooks\\nbtbooks\\models\\orderinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5D961CD-ACE5-4463-89CF-18BC0493B0EF}|NBTBooks\\NBTBooks.csproj|solutionrelative:nbtbooks\\models\\orderinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5D961CD-ACE5-4463-89CF-18BC0493B0EF}|NBTBooks\\NBTBooks.csproj|d:\\t\u1ED1t nghi\u1EC7p\\nbtbooks\\nbtbooks\\controllers\\bookcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5D961CD-ACE5-4463-89CF-18BC0493B0EF}|NBTBooks\\NBTBooks.csproj|solutionrelative:nbtbooks\\controllers\\bookcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5D961CD-ACE5-4463-89CF-18BC0493B0EF}|NBTBooks\\NBTBooks.csproj|d:\\t\u1ED1t nghi\u1EC7p\\nbtbooks\\nbtbooks\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B5D961CD-ACE5-4463-89CF-18BC0493B0EF}|NBTBooks\\NBTBooks.csproj|solutionrelative:nbtbooks\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5D961CD-ACE5-4463-89CF-18BC0493B0EF}|NBTBooks\\NBTBooks.csproj|d:\\t\u1ED1t nghi\u1EC7p\\nbtbooks\\nbtbooks\\views\\home\\search.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B5D961CD-ACE5-4463-89CF-18BC0493B0EF}|NBTBooks\\NBTBooks.csproj|solutionrelative:nbtbooks\\views\\home\\search.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5D961CD-ACE5-4463-89CF-18BC0493B0EF}|NBTBooks\\NBTBooks.csproj|d:\\t\u1ED1t nghi\u1EC7p\\nbtbooks\\nbtbooks\\views\\admin\\products.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B5D961CD-ACE5-4463-89CF-18BC0493B0EF}|NBTBooks\\NBTBooks.csproj|solutionrelative:nbtbooks\\views\\admin\\products.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5D961CD-ACE5-4463-89CF-18BC0493B0EF}|NBTBooks\\NBTBooks.csproj|d:\\t\u1ED1t nghi\u1EC7p\\nbtbooks\\nbtbooks\\views\\book\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B5D961CD-ACE5-4463-89CF-18BC0493B0EF}|NBTBooks\\NBTBooks.csproj|solutionrelative:nbtbooks\\views\\book\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5D961CD-ACE5-4463-89CF-18BC0493B0EF}|NBTBooks\\NBTBooks.csproj|d:\\t\u1ED1t nghi\u1EC7p\\nbtbooks\\nbtbooks\\views\\cart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B5D961CD-ACE5-4463-89CF-18BC0493B0EF}|NBTBooks\\NBTBooks.csproj|solutionrelative:nbtbooks\\views\\cart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5D961CD-ACE5-4463-89CF-18BC0493B0EF}|NBTBooks\\NBTBooks.csproj|d:\\t\u1ED1t nghi\u1EC7p\\nbtbooks\\nbtbooks\\controllers\\authorscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5D961CD-ACE5-4463-89CF-18BC0493B0EF}|NBTBooks\\NBTBooks.csproj|solutionrelative:nbtbooks\\controllers\\authorscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5D961CD-ACE5-4463-89CF-18BC0493B0EF}|NBTBooks\\NBTBooks.csproj|d:\\t\u1ED1t nghi\u1EC7p\\nbtbooks\\nbtbooks\\models\\author.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5D961CD-ACE5-4463-89CF-18BC0493B0EF}|NBTBooks\\NBTBooks.csproj|solutionrelative:nbtbooks\\models\\author.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5D961CD-ACE5-4463-89CF-18BC0493B0EF}|NBTBooks\\NBTBooks.csproj|d:\\t\u1ED1t nghi\u1EC7p\\nbtbooks\\nbtbooks\\models\\review.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5D961CD-ACE5-4463-89CF-18BC0493B0EF}|NBTBooks\\NBTBooks.csproj|solutionrelative:nbtbooks\\models\\review.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5D961CD-ACE5-4463-89CF-18BC0493B0EF}|NBTBooks\\NBTBooks.csproj|d:\\t\u1ED1t nghi\u1EC7p\\nbtbooks\\nbtbooks\\wwwroot\\css\\nbt-style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{B5D961CD-ACE5-4463-89CF-18BC0493B0EF}|NBTBooks\\NBTBooks.csproj|solutionrelative:nbtbooks\\wwwroot\\css\\nbt-style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5D961CD-ACE5-4463-89CF-18BC0493B0EF}|NBTBooks\\NBTBooks.csproj|d:\\t\u1ED1t nghi\u1EC7p\\nbtbooks\\nbtbooks\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5D961CD-ACE5-4463-89CF-18BC0493B0EF}|NBTBooks\\NBTBooks.csproj|solutionrelative:nbtbooks\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5D961CD-ACE5-4463-89CF-18BC0493B0EF}|NBTBooks\\NBTBooks.csproj|d:\\t\u1ED1t nghi\u1EC7p\\nbtbooks\\nbtbooks\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5D961CD-ACE5-4463-89CF-18BC0493B0EF}|NBTBooks\\NBTBooks.csproj|solutionrelative:nbtbooks\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5D961CD-ACE5-4463-89CF-18BC0493B0EF}|NBTBooks\\NBTBooks.csproj|d:\\t\u1ED1t nghi\u1EC7p\\nbtbooks\\nbtbooks\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B5D961CD-ACE5-4463-89CF-18BC0493B0EF}|NBTBooks\\NBTBooks.csproj|solutionrelative:nbtbooks\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5D961CD-ACE5-4463-89CF-18BC0493B0EF}|NBTBooks\\NBTBooks.csproj|d:\\t\u1ED1t nghi\u1EC7p\\nbtbooks\\nbtbooks\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5D961CD-ACE5-4463-89CF-18BC0493B0EF}|NBTBooks\\NBTBooks.csproj|solutionrelative:nbtbooks\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5D961CD-ACE5-4463-89CF-18BC0493B0EF}|NBTBooks\\NBTBooks.csproj|d:\\t\u1ED1t nghi\u1EC7p\\nbtbooks\\nbtbooks\\views\\admin\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B5D961CD-ACE5-4463-89CF-18BC0493B0EF}|NBTBooks\\NBTBooks.csproj|solutionrelative:nbtbooks\\views\\admin\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5D961CD-ACE5-4463-89CF-18BC0493B0EF}|NBTBooks\\NBTBooks.csproj|d:\\t\u1ED1t nghi\u1EC7p\\nbtbooks\\nbtbooks\\views\\admin\\revenuereport.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B5D961CD-ACE5-4463-89CF-18BC0493B0EF}|NBTBooks\\NBTBooks.csproj|solutionrelative:nbtbooks\\views\\admin\\revenuereport.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5D961CD-ACE5-4463-89CF-18BC0493B0EF}|NBTBooks\\NBTBooks.csproj|d:\\t\u1ED1t nghi\u1EC7p\\nbtbooks\\nbtbooks\\views\\admin\\editproduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B5D961CD-ACE5-4463-89CF-18BC0493B0EF}|NBTBooks\\NBTBooks.csproj|solutionrelative:nbtbooks\\views\\admin\\editproduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5D961CD-ACE5-4463-89CF-18BC0493B0EF}|NBTBooks\\NBTBooks.csproj|d:\\t\u1ED1t nghi\u1EC7p\\nbtbooks\\nbtbooks\\views\\admin\\orders.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B5D961CD-ACE5-4463-89CF-18BC0493B0EF}|NBTBooks\\NBTBooks.csproj|solutionrelative:nbtbooks\\views\\admin\\orders.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5D961CD-ACE5-4463-89CF-18BC0493B0EF}|NBTBooks\\NBTBooks.csproj|d:\\t\u1ED1t nghi\u1EC7p\\nbtbooks\\nbtbooks\\views\\admin\\orderdetail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B5D961CD-ACE5-4463-89CF-18BC0493B0EF}|NBTBooks\\NBTBooks.csproj|solutionrelative:nbtbooks\\views\\admin\\orderdetail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5D961CD-ACE5-4463-89CF-18BC0493B0EF}|NBTBooks\\NBTBooks.csproj|d:\\t\u1ED1t nghi\u1EC7p\\nbtbooks\\nbtbooks\\views\\admin\\createproduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B5D961CD-ACE5-4463-89CF-18BC0493B0EF}|NBTBooks\\NBTBooks.csproj|solutionrelative:nbtbooks\\views\\admin\\createproduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5D961CD-ACE5-4463-89CF-18BC0493B0EF}|NBTBooks\\NBTBooks.csproj|d:\\t\u1ED1t nghi\u1EC7p\\nbtbooks\\nbtbooks\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5D961CD-ACE5-4463-89CF-18BC0493B0EF}|NBTBooks\\NBTBooks.csproj|solutionrelative:nbtbooks\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5D961CD-ACE5-4463-89CF-18BC0493B0EF}|NBTBooks\\NBTBooks.csproj|d:\\t\u1ED1t nghi\u1EC7p\\nbtbooks\\nbtbooks\\models\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5D961CD-ACE5-4463-89CF-18BC0493B0EF}|NBTBooks\\NBTBooks.csproj|solutionrelative:nbtbooks\\models\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5D961CD-ACE5-4463-89CF-18BC0493B0EF}|NBTBooks\\NBTBooks.csproj|d:\\t\u1ED1t nghi\u1EC7p\\nbtbooks\\nbtbooks\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B5D961CD-ACE5-4463-89CF-18BC0493B0EF}|NBTBooks\\NBTBooks.csproj|solutionrelative:nbtbooks\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5D961CD-ACE5-4463-89CF-18BC0493B0EF}|NBTBooks\\NBTBooks.csproj|d:\\t\u1ED1t nghi\u1EC7p\\nbtbooks\\nbtbooks\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B5D961CD-ACE5-4463-89CF-18BC0493B0EF}|NBTBooks\\NBTBooks.csproj|solutionrelative:nbtbooks\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5D961CD-ACE5-4463-89CF-18BC0493B0EF}|NBTBooks\\NBTBooks.csproj|d:\\t\u1ED1t nghi\u1EC7p\\nbtbooks\\nbtbooks\\views\\cart\\paymentqr.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B5D961CD-ACE5-4463-89CF-18BC0493B0EF}|NBTBooks\\NBTBooks.csproj|solutionrelative:nbtbooks\\views\\cart\\paymentqr.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5D961CD-ACE5-4463-89CF-18BC0493B0EF}|NBTBooks\\NBTBooks.csproj|d:\\t\u1ED1t nghi\u1EC7p\\nbtbooks\\nbtbooks\\views\\cart\\success.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B5D961CD-ACE5-4463-89CF-18BC0493B0EF}|NBTBooks\\NBTBooks.csproj|solutionrelative:nbtbooks\\views\\cart\\success.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5D961CD-ACE5-4463-89CF-18BC0493B0EF}|NBTBooks\\NBTBooks.csproj|d:\\t\u1ED1t nghi\u1EC7p\\nbtbooks\\nbtbooks\\views\\cart\\checkout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B5D961CD-ACE5-4463-89CF-18BC0493B0EF}|NBTBooks\\NBTBooks.csproj|solutionrelative:nbtbooks\\views\\cart\\checkout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\T\u1ED1t Nghi\u1EC7p\\NBTBooks\\NBTBooks\\Views\\Book\\Details.cshtml",
+              "RelativeDocumentMoniker": "NBTBooks\\Views\\Book\\Details.cshtml",
+              "ToolTip": "D:\\T\u1ED1t Nghi\u1EC7p\\NBTBooks\\NBTBooks\\Views\\Book\\Details.cshtml",
+              "RelativeToolTip": "NBTBooks\\Views\\Book\\Details.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAwBcAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-28T09:03:25.578Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Banner.cs",
+              "DocumentMoniker": "D:\\T\u1ED1t Nghi\u1EC7p\\NBTBooks\\NBTBooks\\Models\\Banner.cs",
+              "RelativeDocumentMoniker": "NBTBooks\\Models\\Banner.cs",
+              "ToolTip": "D:\\T\u1ED1t Nghi\u1EC7p\\NBTBooks\\NBTBooks\\Models\\Banner.cs",
+              "RelativeToolTip": "NBTBooks\\Models\\Banner.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T14:59:56.151Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Book.cs",
+              "DocumentMoniker": "D:\\T\u1ED1t Nghi\u1EC7p\\NBTBooks\\NBTBooks\\Models\\Book.cs",
+              "RelativeDocumentMoniker": "NBTBooks\\Models\\Book.cs",
+              "ToolTip": "D:\\T\u1ED1t Nghi\u1EC7p\\NBTBooks\\NBTBooks\\Models\\Book.cs",
+              "RelativeToolTip": "NBTBooks\\Models\\Book.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAowDQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T08:40:22.523Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "D:\\T\u1ED1t Nghi\u1EC7p\\NBTBooks\\NBTBooks\\Models\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "NBTBooks\\Models\\ApplicationDbContext.cs",
+              "ToolTip": "D:\\T\u1ED1t Nghi\u1EC7p\\NBTBooks\\NBTBooks\\Models\\ApplicationDbContext.cs",
+              "RelativeToolTip": "NBTBooks\\Models\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAA1wD8AAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T11:40:41.537Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "OrderDetail.cshtml",
+              "DocumentMoniker": "D:\\T\u1ED1t Nghi\u1EC7p\\NBTBooks\\NBTBooks\\Views\\Account\\OrderDetail.cshtml",
+              "RelativeDocumentMoniker": "NBTBooks\\Views\\Account\\OrderDetail.cshtml",
+              "ToolTip": "D:\\T\u1ED1t Nghi\u1EC7p\\NBTBooks\\NBTBooks\\Views\\Account\\OrderDetail.cshtml",
+              "RelativeToolTip": "NBTBooks\\Views\\Account\\OrderDetail.cshtml",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAswCgAAAB2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-16T08:36:19.247Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Orders.cshtml",
+              "DocumentMoniker": "D:\\T\u1ED1t Nghi\u1EC7p\\NBTBooks\\NBTBooks\\Views\\Account\\Orders.cshtml",
+              "RelativeDocumentMoniker": "NBTBooks\\Views\\Account\\Orders.cshtml",
+              "ToolTip": "D:\\T\u1ED1t Nghi\u1EC7p\\NBTBooks\\NBTBooks\\Views\\Account\\Orders.cshtml",
+              "RelativeToolTip": "NBTBooks\\Views\\Account\\Orders.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAF8AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-13T07:41:17.319Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\T\u1ED1t Nghi\u1EC7p\\NBTBooks\\NBTBooks\\Views\\Author\\Details.cshtml",
+              "RelativeDocumentMoniker": "NBTBooks\\Views\\Author\\Details.cshtml",
+              "ToolTip": "D:\\T\u1ED1t Nghi\u1EC7p\\NBTBooks\\NBTBooks\\Views\\Author\\Details.cshtml",
+              "RelativeToolTip": "NBTBooks\\Views\\Author\\Details.cshtml",
+              "ViewState": "AgIAACkAAAAAAAAAAAAswDQAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-28T07:39:57.281Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\T\u1ED1t Nghi\u1EC7p\\NBTBooks\\NBTBooks\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "NBTBooks\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\T\u1ED1t Nghi\u1EC7p\\NBTBooks\\NBTBooks\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "NBTBooks\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAjwCUAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T08:41:03.039Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\T\u1ED1t Nghi\u1EC7p\\NBTBooks\\NBTBooks\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "NBTBooks\\Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\T\u1ED1t Nghi\u1EC7p\\NBTBooks\\NBTBooks\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "NBTBooks\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAGkBAAAAAAAAAAAswH8BAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-10T08:41:59.019Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "OrderInfo.cs",
+              "DocumentMoniker": "D:\\T\u1ED1t Nghi\u1EC7p\\NBTBooks\\NBTBooks\\Models\\OrderInfo.cs",
+              "RelativeDocumentMoniker": "NBTBooks\\Models\\OrderInfo.cs",
+              "ToolTip": "D:\\T\u1ED1t Nghi\u1EC7p\\NBTBooks\\NBTBooks\\Models\\OrderInfo.cs",
+              "RelativeToolTip": "NBTBooks\\Models\\OrderInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T08:28:09.314Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "D:\\T\u1ED1t Nghi\u1EC7p\\NBTBooks\\NBTBooks\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "NBTBooks\\Controllers\\AccountController.cs",
+              "ToolTip": "D:\\T\u1ED1t Nghi\u1EC7p\\NBTBooks\\NBTBooks\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "NBTBooks\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAEoAAAAAAAAAAAAowGsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T11:41:19.175Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "BookController.cs",
+              "DocumentMoniker": "D:\\T\u1ED1t Nghi\u1EC7p\\NBTBooks\\NBTBooks\\Controllers\\BookController.cs",
+              "RelativeDocumentMoniker": "NBTBooks\\Controllers\\BookController.cs",
+              "ToolTip": "D:\\T\u1ED1t Nghi\u1EC7p\\NBTBooks\\NBTBooks\\Controllers\\BookController.cs",
+              "RelativeToolTip": "NBTBooks\\Controllers\\BookController.cs",
+              "ViewState": "AgIAAF0AAAAAAAAAAAAowBwAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T13:56:59.41Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\T\u1ED1t Nghi\u1EC7p\\NBTBooks\\NBTBooks\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "NBTBooks\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\T\u1ED1t Nghi\u1EC7p\\NBTBooks\\NBTBooks\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "NBTBooks\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAH4AAAAAAAAAAAAAAFYAAACJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-10T08:41:37.526Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Search.cshtml",
+              "DocumentMoniker": "D:\\T\u1ED1t Nghi\u1EC7p\\NBTBooks\\NBTBooks\\Views\\Home\\Search.cshtml",
+              "RelativeDocumentMoniker": "NBTBooks\\Views\\Home\\Search.cshtml",
+              "ToolTip": "D:\\T\u1ED1t Nghi\u1EC7p\\NBTBooks\\NBTBooks\\Views\\Home\\Search.cshtml",
+              "RelativeToolTip": "NBTBooks\\Views\\Home\\Search.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-11T07:10:45.904Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Products.cshtml",
+              "DocumentMoniker": "D:\\T\u1ED1t Nghi\u1EC7p\\NBTBooks\\NBTBooks\\Views\\Admin\\Products.cshtml",
+              "RelativeDocumentMoniker": "NBTBooks\\Views\\Admin\\Products.cshtml",
+              "ToolTip": "D:\\T\u1ED1t Nghi\u1EC7p\\NBTBooks\\NBTBooks\\Views\\Admin\\Products.cshtml",
+              "RelativeToolTip": "NBTBooks\\Views\\Admin\\Products.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-13T08:08:15.159Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\T\u1ED1t Nghi\u1EC7p\\NBTBooks\\NBTBooks\\Views\\Book\\Index.cshtml",
+              "RelativeDocumentMoniker": "NBTBooks\\Views\\Book\\Index.cshtml",
+              "ToolTip": "D:\\T\u1ED1t Nghi\u1EC7p\\NBTBooks\\NBTBooks\\Views\\Book\\Index.cshtml",
+              "RelativeToolTip": "NBTBooks\\Views\\Book\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGQAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-25T14:13:38.215Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\T\u1ED1t Nghi\u1EC7p\\NBTBooks\\NBTBooks\\Views\\Cart\\Index.cshtml",
+              "RelativeDocumentMoniker": "NBTBooks\\Views\\Cart\\Index.cshtml",
+              "ToolTip": "D:\\T\u1ED1t Nghi\u1EC7p\\NBTBooks\\NBTBooks\\Views\\Cart\\Index.cshtml",
+              "RelativeToolTip": "NBTBooks\\Views\\Cart\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADAAAABbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-11T08:07:55.976Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "AuthorsController.cs",
+              "DocumentMoniker": "D:\\T\u1ED1t Nghi\u1EC7p\\NBTBooks\\NBTBooks\\Controllers\\AuthorsController.cs",
+              "RelativeDocumentMoniker": "NBTBooks\\Controllers\\AuthorsController.cs",
+              "ToolTip": "D:\\T\u1ED1t Nghi\u1EC7p\\NBTBooks\\NBTBooks\\Controllers\\AuthorsController.cs",
+              "RelativeToolTip": "NBTBooks\\Controllers\\AuthorsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-28T07:38:46.178Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Author.cs",
+              "DocumentMoniker": "D:\\T\u1ED1t Nghi\u1EC7p\\NBTBooks\\NBTBooks\\Models\\Author.cs",
+              "RelativeDocumentMoniker": "NBTBooks\\Models\\Author.cs",
+              "ToolTip": "D:\\T\u1ED1t Nghi\u1EC7p\\NBTBooks\\NBTBooks\\Models\\Author.cs",
+              "RelativeToolTip": "NBTBooks\\Models\\Author.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T14:09:52.04Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "nbt-style.css",
+              "DocumentMoniker": "D:\\T\u1ED1t Nghi\u1EC7p\\NBTBooks\\NBTBooks\\wwwroot\\css\\nbt-style.css",
+              "RelativeDocumentMoniker": "NBTBooks\\wwwroot\\css\\nbt-style.css",
+              "ToolTip": "D:\\T\u1ED1t Nghi\u1EC7p\\NBTBooks\\NBTBooks\\wwwroot\\css\\nbt-style.css",
+              "RelativeToolTip": "NBTBooks\\wwwroot\\css\\nbt-style.css",
+              "ViewState": "AgIAAK8AAAAAAAAAAADwv+QAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-03-10T08:56:21.627Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Category.cs",
+              "DocumentMoniker": "D:\\T\u1ED1t Nghi\u1EC7p\\NBTBooks\\NBTBooks\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "NBTBooks\\Models\\Category.cs",
+              "ToolTip": "D:\\T\u1ED1t Nghi\u1EC7p\\NBTBooks\\NBTBooks\\Models\\Category.cs",
+              "RelativeToolTip": "NBTBooks\\Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T13:55:13.689Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Review.cs",
+              "DocumentMoniker": "D:\\T\u1ED1t Nghi\u1EC7p\\NBTBooks\\NBTBooks\\Models\\Review.cs",
+              "RelativeDocumentMoniker": "NBTBooks\\Models\\Review.cs",
+              "ToolTip": "D:\\T\u1ED1t Nghi\u1EC7p\\NBTBooks\\NBTBooks\\Models\\Review.cs",
+              "RelativeToolTip": "NBTBooks\\Models\\Review.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T14:15:36.004Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "D:\\T\u1ED1t Nghi\u1EC7p\\NBTBooks\\NBTBooks\\Views\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "NBTBooks\\Views\\Account\\Register.cshtml",
+              "ToolTip": "D:\\T\u1ED1t Nghi\u1EC7p\\NBTBooks\\NBTBooks\\Views\\Account\\Register.cshtml",
+              "RelativeToolTip": "NBTBooks\\Views\\Account\\Register.cshtml",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAAwEIAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-12T08:58:33.839Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Dashboard.cshtml",
+              "DocumentMoniker": "D:\\T\u1ED1t Nghi\u1EC7p\\NBTBooks\\NBTBooks\\Views\\Admin\\Dashboard.cshtml",
+              "RelativeDocumentMoniker": "NBTBooks\\Views\\Admin\\Dashboard.cshtml",
+              "ToolTip": "D:\\T\u1ED1t Nghi\u1EC7p\\NBTBooks\\NBTBooks\\Views\\Admin\\Dashboard.cshtml",
+              "RelativeToolTip": "NBTBooks\\Views\\Admin\\Dashboard.cshtml",
+              "ViewState": "AgIAAGIAAAAAAAAAAAAswHoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-13T07:56:18.889Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "D:\\T\u1ED1t Nghi\u1EC7p\\NBTBooks\\NBTBooks\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "NBTBooks\\Controllers\\AdminController.cs",
+              "ToolTip": "D:\\T\u1ED1t Nghi\u1EC7p\\NBTBooks\\NBTBooks\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "NBTBooks\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAAwDQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T07:55:18.322Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "CartController.cs",
+              "DocumentMoniker": "D:\\T\u1ED1t Nghi\u1EC7p\\NBTBooks\\NBTBooks\\Controllers\\CartController.cs",
+              "RelativeDocumentMoniker": "NBTBooks\\Controllers\\CartController.cs",
+              "ToolTip": "D:\\T\u1ED1t Nghi\u1EC7p\\NBTBooks\\NBTBooks\\Controllers\\CartController.cs",
+              "RelativeToolTip": "NBTBooks\\Controllers\\CartController.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAgwBQAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T08:04:23.12Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "OrderDetail.cshtml",
+              "DocumentMoniker": "D:\\T\u1ED1t Nghi\u1EC7p\\NBTBooks\\NBTBooks\\Views\\Admin\\OrderDetail.cshtml",
+              "RelativeDocumentMoniker": "NBTBooks\\Views\\Admin\\OrderDetail.cshtml",
+              "ToolTip": "D:\\T\u1ED1t Nghi\u1EC7p\\NBTBooks\\NBTBooks\\Views\\Admin\\OrderDetail.cshtml",
+              "RelativeToolTip": "NBTBooks\\Views\\Admin\\OrderDetail.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABsAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-16T07:33:21.471Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "RevenueReport.cshtml",
+              "DocumentMoniker": "D:\\T\u1ED1t Nghi\u1EC7p\\NBTBooks\\NBTBooks\\Views\\Admin\\RevenueReport.cshtml",
+              "RelativeDocumentMoniker": "NBTBooks\\Views\\Admin\\RevenueReport.cshtml",
+              "ToolTip": "D:\\T\u1ED1t Nghi\u1EC7p\\NBTBooks\\NBTBooks\\Views\\Admin\\RevenueReport.cshtml",
+              "RelativeToolTip": "NBTBooks\\Views\\Admin\\RevenueReport.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-18T14:53:10.734Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Orders.cshtml",
+              "DocumentMoniker": "D:\\T\u1ED1t Nghi\u1EC7p\\NBTBooks\\NBTBooks\\Views\\Admin\\Orders.cshtml",
+              "RelativeDocumentMoniker": "NBTBooks\\Views\\Admin\\Orders.cshtml",
+              "ToolTip": "D:\\T\u1ED1t Nghi\u1EC7p\\NBTBooks\\NBTBooks\\Views\\Admin\\Orders.cshtml",
+              "RelativeToolTip": "NBTBooks\\Views\\Admin\\Orders.cshtml",
+              "ViewState": "AgIAADoAAAAAAAAAAAAswFAAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-13T07:56:53.95Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "EditProduct.cshtml",
+              "DocumentMoniker": "D:\\T\u1ED1t Nghi\u1EC7p\\NBTBooks\\NBTBooks\\Views\\Admin\\EditProduct.cshtml",
+              "RelativeDocumentMoniker": "NBTBooks\\Views\\Admin\\EditProduct.cshtml",
+              "ToolTip": "D:\\T\u1ED1t Nghi\u1EC7p\\NBTBooks\\NBTBooks\\Views\\Admin\\EditProduct.cshtml",
+              "RelativeToolTip": "NBTBooks\\Views\\Admin\\EditProduct.cshtml",
+              "ViewState": "AgIAACEAAAAAAAAAAAAswDcAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-18T14:38:01.302Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "CartItem.cs",
+              "DocumentMoniker": "D:\\T\u1ED1t Nghi\u1EC7p\\NBTBooks\\NBTBooks\\Models\\CartItem.cs",
+              "RelativeDocumentMoniker": "NBTBooks\\Models\\CartItem.cs",
+              "ToolTip": "D:\\T\u1ED1t Nghi\u1EC7p\\NBTBooks\\NBTBooks\\Models\\CartItem.cs",
+              "RelativeToolTip": "NBTBooks\\Models\\CartItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T08:16:57.027Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\T\u1ED1t Nghi\u1EC7p\\NBTBooks\\NBTBooks\\Program.cs",
+              "RelativeDocumentMoniker": "NBTBooks\\Program.cs",
+              "ToolTip": "D:\\T\u1ED1t Nghi\u1EC7p\\NBTBooks\\NBTBooks\\Program.cs",
+              "RelativeToolTip": "NBTBooks\\Program.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAwDgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T07:55:08.904Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "CreateProduct.cshtml",
+              "DocumentMoniker": "D:\\T\u1ED1t Nghi\u1EC7p\\NBTBooks\\NBTBooks\\Views\\Admin\\CreateProduct.cshtml",
+              "RelativeDocumentMoniker": "NBTBooks\\Views\\Admin\\CreateProduct.cshtml",
+              "ToolTip": "D:\\T\u1ED1t Nghi\u1EC7p\\NBTBooks\\NBTBooks\\Views\\Admin\\CreateProduct.cshtml",
+              "RelativeToolTip": "NBTBooks\\Views\\Admin\\CreateProduct.cshtml",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAswBoAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-13T08:27:35.976Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\T\u1ED1t Nghi\u1EC7p\\NBTBooks\\NBTBooks\\appsettings.json",
+              "RelativeDocumentMoniker": "NBTBooks\\appsettings.json",
+              "ToolTip": "D:\\T\u1ED1t Nghi\u1EC7p\\NBTBooks\\NBTBooks\\appsettings.json",
+              "RelativeToolTip": "NBTBooks\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-12T08:54:39.98Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "D:\\T\u1ED1t Nghi\u1EC7p\\NBTBooks\\NBTBooks\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "NBTBooks\\Views\\Account\\Login.cshtml",
+              "ToolTip": "D:\\T\u1ED1t Nghi\u1EC7p\\NBTBooks\\NBTBooks\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "NBTBooks\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAswC4AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-12T08:58:05.555Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "PaymentQR.cshtml",
+              "DocumentMoniker": "D:\\T\u1ED1t Nghi\u1EC7p\\NBTBooks\\NBTBooks\\Views\\Cart\\PaymentQR.cshtml",
+              "RelativeDocumentMoniker": "NBTBooks\\Views\\Cart\\PaymentQR.cshtml",
+              "ToolTip": "D:\\T\u1ED1t Nghi\u1EC7p\\NBTBooks\\NBTBooks\\Views\\Cart\\PaymentQR.cshtml",
+              "RelativeToolTip": "NBTBooks\\Views\\Cart\\PaymentQR.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAwBYAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-11T08:29:33.887Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Checkout.cshtml",
+              "DocumentMoniker": "D:\\T\u1ED1t Nghi\u1EC7p\\NBTBooks\\NBTBooks\\Views\\Cart\\Checkout.cshtml",
+              "RelativeDocumentMoniker": "NBTBooks\\Views\\Cart\\Checkout.cshtml",
+              "ToolTip": "D:\\T\u1ED1t Nghi\u1EC7p\\NBTBooks\\NBTBooks\\Views\\Cart\\Checkout.cshtml",
+              "RelativeToolTip": "NBTBooks\\Views\\Cart\\Checkout.cshtml",
+              "ViewState": "AgIAAFwAAAAAAAAAAAAAwHAAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-11T08:29:02.547Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Success.cshtml",
+              "DocumentMoniker": "D:\\T\u1ED1t Nghi\u1EC7p\\NBTBooks\\NBTBooks\\Views\\Cart\\Success.cshtml",
+              "RelativeDocumentMoniker": "NBTBooks\\Views\\Cart\\Success.cshtml",
+              "ToolTip": "D:\\T\u1ED1t Nghi\u1EC7p\\NBTBooks\\NBTBooks\\Views\\Cart\\Success.cshtml",
+              "RelativeToolTip": "NBTBooks\\Views\\Cart\\Success.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-11T08:35:04.387Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
