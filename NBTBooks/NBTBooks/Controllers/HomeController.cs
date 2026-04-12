@@ -62,16 +62,20 @@ namespace NBTBooks.Controllers
 
         // 4. GỢI Ý TÌM KIẾM (Giữ nguyên)
         [HttpGet]
+        [HttpGet]
         public IActionResult GetSuggestions(string term)
         {
-            if (string.IsNullOrEmpty(term)) return Json(null);
+            if (string.IsNullOrEmpty(term)) return Json(new List<object>());
+
+            // Dùng ToLower() để gõ "bạch" hay "Bạch" đều ra kết quả
+            var query = term.ToLower();
 
             var suggestions = _db.Books
-                .Where(b => b.Title.Contains(term))
+                .Where(b => b.Title != null && b.Title.ToLower().Contains(query))
                 .Select(b => new {
-                    title = b.Title,
-                    price = b.Price.ToString("N0") + "₫",
-                    image = b.ImageUrl
+                    Title = b.Title,
+                    Price = b.Price.ToString("N0") + "₫",
+                    Image = b.ImageUrl
                 })
                 .Take(5)
                 .ToList();

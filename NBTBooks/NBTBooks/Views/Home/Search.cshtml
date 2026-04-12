@@ -1,22 +1,39 @@
 ﻿@model List<NBTBooks.Models.Book>
 
 <div class="container my-5">
-    <h3 class="mb-4">Kết quả tìm kiếm cho: <span class="text-danger">"@ViewBag.SearchQuery"</span></h3>
+    @* Sửa từ SearchQuery thành Query để khớp với HomeController của ông *@
+    <h3 class="mb-4">Kết quả tìm kiếm cho: <span class="text-danger">"@ViewBag.Query"</span></h3>
     <hr />
 
-    @if (Model.Any())
+    @if (Model != null && Model.Any())
     {
         <div class="row row-cols-2 row-cols-md-5 g-4">
             @foreach (var book in Model)
             {
                 <div class="col">
-                    <div class="card h-100 book-card shadow-sm p-2">
-                        <div class="book-img-container" style="height:180px; display:flex; align-items:center; justify-content:center;">
-                            <img src="@book.ImageUrl" class="img-fluid" style="max-height:100%; object-fit:contain;">
+                    <div class="card h-100 book-card shadow-sm p-2" style="border: 1px solid #eee; border-radius: 8px;">
+                        @* 1. KHỐI ẢNH *@
+                        <div class="book-img-container" style="height:180px; display:flex; align-items:center; justify-content:center; overflow:hidden;">
+                            <img src="@book.ImageUrl" class="img-fluid" style="max-height:100%; object-fit:contain;" onerror="this.src='/images/books/default.png'">
                         </div>
-                        <div class="card-body p-2">
-                            <h6 class="fw-bold small text-dark" style="height:40px; overflow:hidden;">@book.Title</h6>
-                            <div class="text-danger fw-bold">@book.Price.ToString("N0")₫</div>
+
+                        @* 2. KHỐI THÔNG TIN *@
+                        <div class="card-body p-2 d-flex flex-column">
+                            <h6 class="fw-bold small text-dark" style="height:40px; overflow:hidden; margin-bottom: 8px; line-height: 1.4;">
+                                @book.Title
+                            </h6>
+                            <div class="text-danger fw-bold mb-3" style="font-size: 15px;">
+                                @book.Price.ToString("N0")₫
+                            </div>
+
+                            @* 3. NÚT THÊM VÀO GIỎ - Nằm ở dưới cùng của Card *@
+                            <div class="mt-auto">
+                                <a href="@Url.Action("AddToCart", "Cart", new { id = book.Id })"
+                                   class="btn btn-danger w-100 fw-bold small py-2"
+                                   style="background-color: #e31e24; border: none; font-size: 13px;">
+                                    <i class="fa fa-shopping-cart me-1"></i> Thêm vào giỏ
+                                </a>
+                            </div>
                         </div>
                     </div>
                 </div>
@@ -25,6 +42,8 @@
     }
     else
     {
-        <div class="alert alert-warning">Rất tiếc, không tìm thấy sản phẩm nào phù hợp với từ khóa của bạn.</div>
+        <div class="alert alert-warning border-0 shadow-sm">
+            <i class="fa fa-info-circle me-2"></i> Rất tiếc, không tìm thấy sản phẩm nào phù hợp với từ khóa của bạn.
+        </div>
     }
 </div>
