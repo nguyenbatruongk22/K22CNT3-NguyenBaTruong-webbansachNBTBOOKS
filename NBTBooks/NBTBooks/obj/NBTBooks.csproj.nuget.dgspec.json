@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\NBTBooks.csproj": {}
+    "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\NBTBooks.csproj": {}
   },
   "projects": {
-    "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\NBTBooks.csproj": {
+    "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\NBTBooks.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\NBTBooks.csproj",
+        "projectUniqueName": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\NBTBooks.csproj",
         "projectName": "NBTBooks",
-        "projectPath": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\NBTBooks.csproj",
+        "projectPath": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\NBTBooks.csproj",
         "packagesPath": "C:\\Users\\Acer\\.nuget\\packages\\",
-        "outputPath": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\obj\\",
+        "outputPath": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\Acer\\AppData\\Roaming\\NuGet\\NuGet.Config",

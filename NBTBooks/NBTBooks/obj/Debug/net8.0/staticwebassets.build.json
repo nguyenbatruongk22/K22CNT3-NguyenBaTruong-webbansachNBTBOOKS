@@ -1,6 +1,6 @@
 {
   "Version": 1,
-  "Hash": "POSYtNB4fFVKOzIhAvaEBkMkuoo9cc8i7tgPnYGQ620=",
+  "Hash": "xbgDXwRWuxKC39pCPAi11cAaNojmyJdD1eX7AmAPwIs=",
   "Source": "NBTBooks",
   "BasePath": "_content/NBTBooks",
   "Mode": "Default",
@@ -10,17 +10,17 @@
     {
       "Name": "NBTBooks\\wwwroot",
       "Source": "NBTBooks",
-      "ContentRoot": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\",
+      "ContentRoot": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\",
       "BasePath": "_content/NBTBooks",
       "Pattern": "**"
     }
   ],
   "Assets": [
     {
-      "Identity": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\obj\\Debug\\net8.0\\scopedcss\\bundle\\NBTBooks.styles.css",
+      "Identity": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\obj\\Debug\\net8.0\\scopedcss\\bundle\\NBTBooks.styles.css",
       "SourceId": "NBTBooks",
       "SourceType": "Computed",
-      "ContentRoot": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\obj\\Debug\\net8.0\\scopedcss\\bundle\\",
+      "ContentRoot": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\obj\\Debug\\net8.0\\scopedcss\\bundle\\",
       "BasePath": "_content/NBTBooks",
       "RelativePath": "NBTBooks.styles.css",
       "AssetKind": "All",
@@ -33,13 +33,13 @@
       "AssetTraitValue": "ApplicationBundle",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\obj\\Debug\\net8.0\\scopedcss\\bundle\\NBTBooks.styles.css"
+      "OriginalItemSpec": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\obj\\Debug\\net8.0\\scopedcss\\bundle\\NBTBooks.styles.css"
     },
     {
-      "Identity": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\NBTBooks.bundle.scp.css",
+      "Identity": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\NBTBooks.bundle.scp.css",
       "SourceId": "NBTBooks",
       "SourceType": "Computed",
-      "ContentRoot": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\",
+      "ContentRoot": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\",
       "BasePath": "_content/NBTBooks",
       "RelativePath": "NBTBooks.bundle.scp.css",
       "AssetKind": "All",
@@ -52,13 +52,13 @@
       "AssetTraitValue": "ProjectBundle",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\NBTBooks.bundle.scp.css"
+      "OriginalItemSpec": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\NBTBooks.bundle.scp.css"
     },
     {
-      "Identity": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\css\\nbt-style.css",
+      "Identity": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\css\\nbt-style.css",
       "SourceId": "NBTBooks",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\",
+      "ContentRoot": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\",
       "BasePath": "_content/NBTBooks",
       "RelativePath": "css/nbt-style.css",
       "AssetKind": "All",
@@ -74,10 +74,10 @@
       "OriginalItemSpec": "wwwroot\\css\\nbt-style.css"
     },
     {
-      "Identity": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\css\\site.css",
+      "Identity": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\css\\site.css",
       "SourceId": "NBTBooks",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\",
+      "ContentRoot": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\",
       "BasePath": "_content/NBTBooks",
       "RelativePath": "css/site.css",
       "AssetKind": "All",
@@ -93,10 +93,10 @@
       "OriginalItemSpec": "wwwroot\\css\\site.css"
     },
     {
-      "Identity": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\favicon.ico",
+      "Identity": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\favicon.ico",
       "SourceId": "NBTBooks",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\",
+      "ContentRoot": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\",
       "BasePath": "_content/NBTBooks",
       "RelativePath": "favicon.ico",
       "AssetKind": "All",
@@ -112,10 +112,10 @@
       "OriginalItemSpec": "wwwroot\\favicon.ico"
     },
     {
-      "Identity": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\images\\books\\AIthucchien.jpg",
+      "Identity": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\images\\books\\AIthucchien.jpg",
       "SourceId": "NBTBooks",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\",
+      "ContentRoot": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\",
       "BasePath": "_content/NBTBooks",
       "RelativePath": "images/books/AIthucchien.jpg",
       "AssetKind": "All",
@@ -131,10 +131,10 @@
       "OriginalItemSpec": "wwwroot\\images\\books\\AIthucchien.jpg"
     },
     {
-      "Identity": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\images\\books\\bachdahanh.webp",
+      "Identity": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\images\\books\\bachdahanh.webp",
       "SourceId": "NBTBooks",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\",
+      "ContentRoot": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\",
       "BasePath": "_content/NBTBooks",
       "RelativePath": "images/books/bachdahanh.webp",
       "AssetKind": "All",
@@ -150,10 +150,10 @@
       "OriginalItemSpec": "wwwroot\\images\\books\\bachdahanh.webp"
     },
     {
-      "Identity": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\images\\books\\baivietmoi.jpeg",
+      "Identity": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\images\\books\\baivietmoi.jpeg",
       "SourceId": "NBTBooks",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\",
+      "ContentRoot": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\",
       "BasePath": "_content/NBTBooks",
       "RelativePath": "images/books/baivietmoi.jpeg",
       "AssetKind": "All",
@@ -169,10 +169,10 @@
       "OriginalItemSpec": "wwwroot\\images\\books\\baivietmoi.jpeg"
     },
     {
-      "Identity": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\images\\books\\banner.png",
+      "Identity": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\images\\books\\banner.png",
       "SourceId": "NBTBooks",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\",
+      "ContentRoot": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\",
       "BasePath": "_content/NBTBooks",
       "RelativePath": "images/books/banner.png",
       "AssetKind": "All",
@@ -188,10 +188,10 @@
       "OriginalItemSpec": "wwwroot\\images\\books\\banner.png"
     },
     {
-      "Identity": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\images\\books\\canh-buom-nau-thou-ay.webp",
+      "Identity": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\images\\books\\canh-buom-nau-thou-ay.webp",
       "SourceId": "NBTBooks",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\",
+      "ContentRoot": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\",
       "BasePath": "_content/NBTBooks",
       "RelativePath": "images/books/canh-buom-nau-thou-ay.webp",
       "AssetKind": "All",
@@ -207,10 +207,10 @@
       "OriginalItemSpec": "wwwroot\\images\\books\\canh-buom-nau-thou-ay.webp"
     },
     {
-      "Identity": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\images\\books\\contho.jpg",
+      "Identity": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\images\\books\\contho.jpg",
       "SourceId": "NBTBooks",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\",
+      "ContentRoot": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\",
       "BasePath": "_content/NBTBooks",
       "RelativePath": "images/books/contho.jpg",
       "AssetKind": "All",
@@ -226,10 +226,10 @@
       "OriginalItemSpec": "wwwroot\\images\\books\\contho.jpg"
     },
     {
-      "Identity": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\images\\books\\diemlanhnhungloitientrituyetdi.webp",
+      "Identity": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\images\\books\\diemlanhnhungloitientrituyetdi.webp",
       "SourceId": "NBTBooks",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\",
+      "ContentRoot": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\",
       "BasePath": "_content/NBTBooks",
       "RelativePath": "images/books/diemlanhnhungloitientrituyetdi.webp",
       "AssetKind": "All",
@@ -245,10 +245,10 @@
       "OriginalItemSpec": "wwwroot\\images\\books\\diemlanhnhungloitientrituyetdi.webp"
     },
     {
-      "Identity": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\images\\books\\haidt.jpg",
+      "Identity": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\images\\books\\haidt.jpg",
       "SourceId": "NBTBooks",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\",
+      "ContentRoot": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\",
       "BasePath": "_content/NBTBooks",
       "RelativePath": "images/books/haidt.jpg",
       "AssetKind": "All",
@@ -264,10 +264,10 @@
       "OriginalItemSpec": "wwwroot\\images\\books\\haidt.jpg"
     },
     {
-      "Identity": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\images\\books\\hieusach.webp",
+      "Identity": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\images\\books\\hieusach.webp",
       "SourceId": "NBTBooks",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\",
+      "ContentRoot": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\",
       "BasePath": "_content/NBTBooks",
       "RelativePath": "images/books/hieusach.webp",
       "AssetKind": "All",
@@ -283,10 +283,10 @@
       "OriginalItemSpec": "wwwroot\\images\\books\\hieusach.webp"
     },
     {
-      "Identity": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\images\\books\\hoi-chung-e-new-01.webp",
+      "Identity": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\images\\books\\hoi-chung-e-new-01.webp",
       "SourceId": "NBTBooks",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\",
+      "ContentRoot": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\",
       "BasePath": "_content/NBTBooks",
       "RelativePath": "images/books/hoi-chung-e-new-01.webp",
       "AssetKind": "All",
@@ -302,10 +302,10 @@
       "OriginalItemSpec": "wwwroot\\images\\books\\hoi-chung-e-new-01.webp"
     },
     {
-      "Identity": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\images\\books\\ieltsacademy.png",
+      "Identity": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\images\\books\\ieltsacademy.png",
       "SourceId": "NBTBooks",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\",
+      "ContentRoot": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\",
       "BasePath": "_content/NBTBooks",
       "RelativePath": "images/books/ieltsacademy.png",
       "AssetKind": "All",
@@ -321,10 +321,10 @@
       "OriginalItemSpec": "wwwroot\\images\\books\\ieltsacademy.png"
     },
     {
-      "Identity": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\images\\books\\ieltscaptoc.jpg",
+      "Identity": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\images\\books\\ieltscaptoc.jpg",
       "SourceId": "NBTBooks",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\",
+      "ContentRoot": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\",
       "BasePath": "_content/NBTBooks",
       "RelativePath": "images/books/ieltscaptoc.jpg",
       "AssetKind": "All",
@@ -340,10 +340,10 @@
       "OriginalItemSpec": "wwwroot\\images\\books\\ieltscaptoc.jpg"
     },
     {
-      "Identity": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\images\\books\\ieltschonguoimoi.jpeg",
+      "Identity": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\images\\books\\ieltschonguoimoi.jpeg",
       "SourceId": "NBTBooks",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\",
+      "ContentRoot": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\",
       "BasePath": "_content/NBTBooks",
       "RelativePath": "images/books/ieltschonguoimoi.jpeg",
       "AssetKind": "All",
@@ -359,10 +359,10 @@
       "OriginalItemSpec": "wwwroot\\images\\books\\ieltschonguoimoi.jpeg"
     },
     {
-      "Identity": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\images\\books\\kanae.png",
+      "Identity": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\images\\books\\kanae.png",
       "SourceId": "NBTBooks",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\",
+      "ContentRoot": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\",
       "BasePath": "_content/NBTBooks",
       "RelativePath": "images/books/kanae.png",
       "AssetKind": "All",
@@ -378,10 +378,10 @@
       "OriginalItemSpec": "wwwroot\\images\\books\\kanae.png"
     },
     {
-      "Identity": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\images\\books\\keigo.webp",
+      "Identity": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\images\\books\\keigo.webp",
       "SourceId": "NBTBooks",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\",
+      "ContentRoot": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\",
       "BasePath": "_content/NBTBooks",
       "RelativePath": "images/books/keigo.webp",
       "AssetKind": "All",
@@ -397,10 +397,10 @@
       "OriginalItemSpec": "wwwroot\\images\\books\\keigo.webp"
     },
     {
-      "Identity": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\images\\books\\khuvuon.webp",
+      "Identity": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\images\\books\\khuvuon.webp",
       "SourceId": "NBTBooks",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\",
+      "ContentRoot": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\",
       "BasePath": "_content/NBTBooks",
       "RelativePath": "images/books/khuvuon.webp",
       "AssetKind": "All",
@@ -416,10 +416,10 @@
       "OriginalItemSpec": "wwwroot\\images\\books\\khuvuon.webp"
     },
     {
-      "Identity": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\images\\books\\kimcactu01.webp",
+      "Identity": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\images\\books\\kimcactu01.webp",
       "SourceId": "NBTBooks",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\",
+      "ContentRoot": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\",
       "BasePath": "_content/NBTBooks",
       "RelativePath": "images/books/kimcactu01.webp",
       "AssetKind": "All",
@@ -435,10 +435,10 @@
       "OriginalItemSpec": "wwwroot\\images\\books\\kimcactu01.webp"
     },
     {
-      "Identity": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\images\\books\\king.jpg",
+      "Identity": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\images\\books\\king.jpg",
       "SourceId": "NBTBooks",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\",
+      "ContentRoot": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\",
       "BasePath": "_content/NBTBooks",
       "RelativePath": "images/books/king.jpg",
       "AssetKind": "All",
@@ -454,10 +454,10 @@
       "OriginalItemSpec": "wwwroot\\images\\books\\king.jpg"
     },
     {
-      "Identity": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\images\\books\\logo.png",
+      "Identity": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\images\\books\\logo.png",
       "SourceId": "NBTBooks",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\",
+      "ContentRoot": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\",
       "BasePath": "_content/NBTBooks",
       "RelativePath": "images/books/logo.png",
       "AssetKind": "All",
@@ -473,10 +473,10 @@
       "OriginalItemSpec": "wwwroot\\images\\books\\logo.png"
     },
     {
-      "Identity": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\images\\books\\matngu.jpg",
+      "Identity": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\images\\books\\matngu.jpg",
       "SourceId": "NBTBooks",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\",
+      "ContentRoot": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\",
       "BasePath": "_content/NBTBooks",
       "RelativePath": "images/books/matngu.jpg",
       "AssetKind": "All",
@@ -492,10 +492,10 @@
       "OriginalItemSpec": "wwwroot\\images\\books\\matngu.jpg"
     },
     {
-      "Identity": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\images\\books\\miengngonhanoi1.webp",
+      "Identity": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\images\\books\\miengngonhanoi1.webp",
       "SourceId": "NBTBooks",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\",
+      "ContentRoot": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\",
       "BasePath": "_content/NBTBooks",
       "RelativePath": "images/books/miengngonhanoi1.webp",
       "AssetKind": "All",
@@ -511,10 +511,10 @@
       "OriginalItemSpec": "wwwroot\\images\\books\\miengngonhanoi1.webp"
     },
     {
-      "Identity": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\images\\books\\nhagiakim.webp",
+      "Identity": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\images\\books\\nhagiakim.webp",
       "SourceId": "NBTBooks",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\",
+      "ContentRoot": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\",
       "BasePath": "_content/NBTBooks",
       "RelativePath": "images/books/nhagiakim.webp",
       "AssetKind": "All",
@@ -530,10 +530,10 @@
       "OriginalItemSpec": "wwwroot\\images\\books\\nhagiakim.webp"
     },
     {
-      "Identity": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\images\\books\\nhungkenguocdoi.png",
+      "Identity": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\images\\books\\nhungkenguocdoi.png",
       "SourceId": "NBTBooks",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\",
+      "ContentRoot": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\",
       "BasePath": "_content/NBTBooks",
       "RelativePath": "images/books/nhungkenguocdoi.png",
       "AssetKind": "All",
@@ -549,10 +549,10 @@
       "OriginalItemSpec": "wwwroot\\images\\books\\nhungkenguocdoi.png"
     },
     {
-      "Identity": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\images\\books\\nvdia.jpg",
+      "Identity": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\images\\books\\nvdia.jpg",
       "SourceId": "NBTBooks",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\",
+      "ContentRoot": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\",
       "BasePath": "_content/NBTBooks",
       "RelativePath": "images/books/nvdia.jpg",
       "AssetKind": "All",
@@ -568,10 +568,10 @@
       "OriginalItemSpec": "wwwroot\\images\\books\\nvdia.jpg"
     },
     {
-      "Identity": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\images\\books\\QR.jpg",
+      "Identity": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\images\\books\\QR.jpg",
       "SourceId": "NBTBooks",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\",
+      "ContentRoot": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\",
       "BasePath": "_content/NBTBooks",
       "RelativePath": "images/books/QR.jpg",
       "AssetKind": "All",
@@ -587,10 +587,10 @@
       "OriginalItemSpec": "wwwroot\\images\\books\\QR.jpg"
     },
     {
-      "Identity": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\images\\books\\rapron.webp",
+      "Identity": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\images\\books\\rapron.webp",
       "SourceId": "NBTBooks",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\",
+      "ContentRoot": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\",
       "BasePath": "_content/NBTBooks",
       "RelativePath": "images/books/rapron.webp",
       "AssetKind": "All",
@@ -606,10 +606,10 @@
       "OriginalItemSpec": "wwwroot\\images\\books\\rapron.webp"
     },
     {
-      "Identity": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\images\\books\\rongngam.png",
+      "Identity": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\images\\books\\rongngam.png",
       "SourceId": "NBTBooks",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\",
+      "ContentRoot": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\",
       "BasePath": "_content/NBTBooks",
       "RelativePath": "images/books/rongngam.png",
       "AssetKind": "All",
@@ -625,10 +625,10 @@
       "OriginalItemSpec": "wwwroot\\images\\books\\rongngam.png"
     },
     {
-      "Identity": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\images\\books\\sachmoiphathanh.jpg",
+      "Identity": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\images\\books\\sachmoiphathanh.jpg",
       "SourceId": "NBTBooks",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\",
+      "ContentRoot": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\",
       "BasePath": "_content/NBTBooks",
       "RelativePath": "images/books/sachmoiphathanh.jpg",
       "AssetKind": "All",
@@ -644,10 +644,10 @@
       "OriginalItemSpec": "wwwroot\\images\\books\\sachmoiphathanh.jpg"
     },
     {
-      "Identity": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\images\\books\\salem.png",
+      "Identity": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\images\\books\\salem.png",
       "SourceId": "NBTBooks",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\",
+      "ContentRoot": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\",
       "BasePath": "_content/NBTBooks",
       "RelativePath": "images/books/salem.png",
       "AssetKind": "All",
@@ -663,10 +663,10 @@
       "OriginalItemSpec": "wwwroot\\images\\books\\salem.png"
     },
     {
-      "Identity": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\images\\books\\theheloau.jpg",
+      "Identity": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\images\\books\\theheloau.jpg",
       "SourceId": "NBTBooks",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\",
+      "ContentRoot": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\",
       "BasePath": "_content/NBTBooks",
       "RelativePath": "images/books/theheloau.jpg",
       "AssetKind": "All",
@@ -682,10 +682,10 @@
       "OriginalItemSpec": "wwwroot\\images\\books\\theheloau.jpg"
     },
     {
-      "Identity": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\images\\books\\theshining.webp",
+      "Identity": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\images\\books\\theshining.webp",
       "SourceId": "NBTBooks",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\",
+      "ContentRoot": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\",
       "BasePath": "_content/NBTBooks",
       "RelativePath": "images/books/theshining.webp",
       "AssetKind": "All",
@@ -701,10 +701,10 @@
       "OriginalItemSpec": "wwwroot\\images\\books\\theshining.webp"
     },
     {
-      "Identity": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\images\\books\\thutoi01.webp",
+      "Identity": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\images\\books\\thutoi01.webp",
       "SourceId": "NBTBooks",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\",
+      "ContentRoot": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\",
       "BasePath": "_content/NBTBooks",
       "RelativePath": "images/books/thutoi01.webp",
       "AssetKind": "All",
@@ -720,10 +720,10 @@
       "OriginalItemSpec": "wwwroot\\images\\books\\thutoi01.webp"
     },
     {
-      "Identity": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\images\\books\\tiengnui.webp",
+      "Identity": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\images\\books\\tiengnui.webp",
       "SourceId": "NBTBooks",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\",
+      "ContentRoot": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\",
       "BasePath": "_content/NBTBooks",
       "RelativePath": "images/books/tiengnui.webp",
       "AssetKind": "All",
@@ -739,10 +739,10 @@
       "OriginalItemSpec": "wwwroot\\images\\books\\tiengnui.webp"
     },
     {
-      "Identity": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\images\\books\\tinh-yeu-bo-xit-400-x-400-px.webp",
+      "Identity": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\images\\books\\tinh-yeu-bo-xit-400-x-400-px.webp",
       "SourceId": "NBTBooks",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\",
+      "ContentRoot": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\",
       "BasePath": "_content/NBTBooks",
       "RelativePath": "images/books/tinh-yeu-bo-xit-400-x-400-px.webp",
       "AssetKind": "All",
@@ -758,10 +758,10 @@
       "OriginalItemSpec": "wwwroot\\images\\books\\tinh-yeu-bo-xit-400-x-400-px.webp"
     },
     {
-      "Identity": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\images\\books\\tuyenthangdaihoc.png",
+      "Identity": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\images\\books\\tuyenthangdaihoc.png",
       "SourceId": "NBTBooks",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\",
+      "ContentRoot": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\",
       "BasePath": "_content/NBTBooks",
       "RelativePath": "images/books/tuyenthangdaihoc.png",
       "AssetKind": "All",
@@ -777,10 +777,10 @@
       "OriginalItemSpec": "wwwroot\\images\\books\\tuyenthangdaihoc.png"
     },
     {
-      "Identity": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\js\\site.js",
+      "Identity": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\js\\site.js",
       "SourceId": "NBTBooks",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\",
+      "ContentRoot": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\",
       "BasePath": "_content/NBTBooks",
       "RelativePath": "js/site.js",
       "AssetKind": "All",
@@ -796,10 +796,10 @@
       "OriginalItemSpec": "wwwroot\\js\\site.js"
     },
     {
-      "Identity": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+      "Identity": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
       "SourceId": "NBTBooks",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\",
+      "ContentRoot": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\",
       "BasePath": "_content/NBTBooks",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap.css",
       "AssetKind": "All",
@@ -815,10 +815,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css"
     },
     {
-      "Identity": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map",
+      "Identity": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map",
       "SourceId": "NBTBooks",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\",
+      "ContentRoot": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\",
       "BasePath": "_content/NBTBooks",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap.css.map",
       "AssetKind": "All",
@@ -834,10 +834,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map"
     },
     {
-      "Identity": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "Identity": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
       "SourceId": "NBTBooks",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\",
+      "ContentRoot": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\",
       "BasePath": "_content/NBTBooks",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap.min.css",
       "AssetKind": "All",
@@ -853,10 +853,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css"
     },
     {
-      "Identity": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
+      "Identity": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
       "SourceId": "NBTBooks",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\",
+      "ContentRoot": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\",
       "BasePath": "_content/NBTBooks",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap.min.css.map",
       "AssetKind": "All",
@@ -872,10 +872,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map"
     },
     {
-      "Identity": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css",
+      "Identity": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css",
       "SourceId": "NBTBooks",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\",
+      "ContentRoot": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\",
       "BasePath": "_content/NBTBooks",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap.rtl.css",
       "AssetKind": "All",
@@ -891,10 +891,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css"
     },
     {
-      "Identity": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map",
+      "Identity": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map",
       "SourceId": "NBTBooks",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\",
+      "ContentRoot": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\",
       "BasePath": "_content/NBTBooks",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap.rtl.css.map",
       "AssetKind": "All",
@@ -910,10 +910,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map"
     },
     {
-      "Identity": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css",
+      "Identity": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css",
       "SourceId": "NBTBooks",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\",
+      "ContentRoot": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\",
       "BasePath": "_content/NBTBooks",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap.rtl.min.css",
       "AssetKind": "All",
@@ -929,10 +929,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css"
     },
     {
-      "Identity": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map",
+      "Identity": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map",
       "SourceId": "NBTBooks",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\",
+      "ContentRoot": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\",
       "BasePath": "_content/NBTBooks",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap.rtl.min.css.map",
       "AssetKind": "All",
@@ -948,10 +948,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map"
     },
     {
-      "Identity": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+      "Identity": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
       "SourceId": "NBTBooks",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\",
+      "ContentRoot": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\",
       "BasePath": "_content/NBTBooks",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-grid.css",
       "AssetKind": "All",
@@ -967,10 +967,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css"
     },
     {
-      "Identity": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
+      "Identity": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
       "SourceId": "NBTBooks",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\",
+      "ContentRoot": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\",
       "BasePath": "_content/NBTBooks",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-grid.css.map",
       "AssetKind": "All",
@@ -986,10 +986,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map"
     },
     {
-      "Identity": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
+      "Identity": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
       "SourceId": "NBTBooks",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\",
+      "ContentRoot": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\",
       "BasePath": "_content/NBTBooks",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-grid.min.css",
       "AssetKind": "All",
@@ -1005,10 +1005,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css"
     },
     {
-      "Identity": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
+      "Identity": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
       "SourceId": "NBTBooks",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\",
+      "ContentRoot": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\",
       "BasePath": "_content/NBTBooks",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-grid.min.css.map",
       "AssetKind": "All",
@@ -1024,10 +1024,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map"
     },
     {
-      "Identity": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css",
+      "Identity": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css",
       "SourceId": "NBTBooks",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\",
+      "ContentRoot": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\",
       "BasePath": "_content/NBTBooks",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-grid.rtl.css",
       "AssetKind": "All",
@@ -1043,10 +1043,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css"
     },
     {
-      "Identity": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map",
+      "Identity": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map",
       "SourceId": "NBTBooks",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\",
+      "ContentRoot": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\",
       "BasePath": "_content/NBTBooks",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-grid.rtl.css.map",
       "AssetKind": "All",
@@ -1062,10 +1062,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map"
     },
     {
-      "Identity": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css",
+      "Identity": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css",
       "SourceId": "NBTBooks",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\",
+      "ContentRoot": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\",
       "BasePath": "_content/NBTBooks",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-grid.rtl.min.css",
       "AssetKind": "All",
@@ -1081,10 +1081,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css"
     },
     {
-      "Identity": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map",
+      "Identity": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map",
       "SourceId": "NBTBooks",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\",
+      "ContentRoot": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\",
       "BasePath": "_content/NBTBooks",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-grid.rtl.min.css.map",
       "AssetKind": "All",
@@ -1100,10 +1100,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map"
     },
     {
-      "Identity": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+      "Identity": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
       "SourceId": "NBTBooks",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\",
+      "ContentRoot": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\",
       "BasePath": "_content/NBTBooks",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-reboot.css",
       "AssetKind": "All",
@@ -1119,10 +1119,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css"
     },
     {
-      "Identity": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
+      "Identity": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
       "SourceId": "NBTBooks",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\",
+      "ContentRoot": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\",
       "BasePath": "_content/NBTBooks",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-reboot.css.map",
       "AssetKind": "All",
@@ -1138,10 +1138,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map"
     },
     {
-      "Identity": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css",
+      "Identity": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css",
       "SourceId": "NBTBooks",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\",
+      "ContentRoot": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\",
       "BasePath": "_content/NBTBooks",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-reboot.min.css",
       "AssetKind": "All",
@@ -1157,10 +1157,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css"
     },
     {
-      "Identity": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
+      "Identity": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
       "SourceId": "NBTBooks",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\",
+      "ContentRoot": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\",
       "BasePath": "_content/NBTBooks",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-reboot.min.css.map",
       "AssetKind": "All",
@@ -1176,10 +1176,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map"
     },
     {
-      "Identity": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css",
+      "Identity": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css",
       "SourceId": "NBTBooks",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\",
+      "ContentRoot": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\",
       "BasePath": "_content/NBTBooks",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-reboot.rtl.css",
       "AssetKind": "All",
@@ -1195,10 +1195,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css"
     },
     {
-      "Identity": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map",
+      "Identity": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map",
       "SourceId": "NBTBooks",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\",
+      "ContentRoot": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\",
       "BasePath": "_content/NBTBooks",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-reboot.rtl.css.map",
       "AssetKind": "All",
@@ -1214,10 +1214,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map"
     },
     {
-      "Identity": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css",
+      "Identity": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css",
       "SourceId": "NBTBooks",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\",
+      "ContentRoot": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\",
       "BasePath": "_content/NBTBooks",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-reboot.rtl.min.css",
       "AssetKind": "All",
@@ -1233,10 +1233,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css"
     },
     {
-      "Identity": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map",
+      "Identity": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map",
       "SourceId": "NBTBooks",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\",
+      "ContentRoot": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\",
       "BasePath": "_content/NBTBooks",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-reboot.rtl.min.css.map",
       "AssetKind": "All",
@@ -1252,10 +1252,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map"
     },
     {
-      "Identity": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+      "Identity": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
       "SourceId": "NBTBooks",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\",
+      "ContentRoot": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\",
       "BasePath": "_content/NBTBooks",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-utilities.css",
       "AssetKind": "All",
@@ -1271,10 +1271,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css"
     },
     {
-      "Identity": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map",
+      "Identity": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map",
       "SourceId": "NBTBooks",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\",
+      "ContentRoot": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\",
       "BasePath": "_content/NBTBooks",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-utilities.css.map",
       "AssetKind": "All",
@@ -1290,10 +1290,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map"
     },
     {
-      "Identity": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css",
+      "Identity": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css",
       "SourceId": "NBTBooks",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\",
+      "ContentRoot": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\",
       "BasePath": "_content/NBTBooks",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-utilities.min.css",
       "AssetKind": "All",
@@ -1309,10 +1309,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css"
     },
     {
-      "Identity": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map",
+      "Identity": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map",
       "SourceId": "NBTBooks",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\",
+      "ContentRoot": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\",
       "BasePath": "_content/NBTBooks",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-utilities.min.css.map",
       "AssetKind": "All",
@@ -1328,10 +1328,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map"
     },
     {
-      "Identity": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css",
+      "Identity": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css",
       "SourceId": "NBTBooks",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\",
+      "ContentRoot": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\",
       "BasePath": "_content/NBTBooks",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-utilities.rtl.css",
       "AssetKind": "All",
@@ -1347,10 +1347,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css"
     },
     {
-      "Identity": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map",
+      "Identity": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map",
       "SourceId": "NBTBooks",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\",
+      "ContentRoot": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\",
       "BasePath": "_content/NBTBooks",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-utilities.rtl.css.map",
       "AssetKind": "All",
@@ -1366,10 +1366,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map"
     },
     {
-      "Identity": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css",
+      "Identity": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css",
       "SourceId": "NBTBooks",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\",
+      "ContentRoot": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\",
       "BasePath": "_content/NBTBooks",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-utilities.rtl.min.css",
       "AssetKind": "All",
@@ -1385,10 +1385,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css"
     },
     {
-      "Identity": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map",
+      "Identity": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map",
       "SourceId": "NBTBooks",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\",
+      "ContentRoot": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\",
       "BasePath": "_content/NBTBooks",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-utilities.rtl.min.css.map",
       "AssetKind": "All",
@@ -1404,10 +1404,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map"
     },
     {
-      "Identity": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
+      "Identity": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
       "SourceId": "NBTBooks",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\",
+      "ContentRoot": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\",
       "BasePath": "_content/NBTBooks",
       "RelativePath": "lib/bootstrap/dist/js/bootstrap.bundle.js",
       "AssetKind": "All",
@@ -1423,10 +1423,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js"
     },
     {
-      "Identity": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
+      "Identity": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
       "SourceId": "NBTBooks",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\",
+      "ContentRoot": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\",
       "BasePath": "_content/NBTBooks",
       "RelativePath": "lib/bootstrap/dist/js/bootstrap.bundle.js.map",
       "AssetKind": "All",
@@ -1442,10 +1442,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map"
     },
     {
-      "Identity": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
+      "Identity": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
       "SourceId": "NBTBooks",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\",
+      "ContentRoot": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\",
       "BasePath": "_content/NBTBooks",
       "RelativePath": "lib/bootstrap/dist/js/bootstrap.bundle.min.js",
       "AssetKind": "All",
@@ -1461,10 +1461,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js"
     },
     {
-      "Identity": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map",
+      "Identity": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map",
       "SourceId": "NBTBooks",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\",
+      "ContentRoot": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\",
       "BasePath": "_content/NBTBooks",
       "RelativePath": "lib/bootstrap/dist/js/bootstrap.bundle.min.js.map",
       "AssetKind": "All",
@@ -1480,10 +1480,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map"
     },
     {
-      "Identity": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js",
+      "Identity": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js",
       "SourceId": "NBTBooks",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\",
+      "ContentRoot": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\",
       "BasePath": "_content/NBTBooks",
       "RelativePath": "lib/bootstrap/dist/js/bootstrap.esm.js",
       "AssetKind": "All",
@@ -1499,10 +1499,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js"
     },
     {
-      "Identity": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map",
+      "Identity": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map",
       "SourceId": "NBTBooks",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\",
+      "ContentRoot": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\",
       "BasePath": "_content/NBTBooks",
       "RelativePath": "lib/bootstrap/dist/js/bootstrap.esm.js.map",
       "AssetKind": "All",
@@ -1518,10 +1518,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map"
     },
     {
-      "Identity": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js",
+      "Identity": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js",
       "SourceId": "NBTBooks",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\",
+      "ContentRoot": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\",
       "BasePath": "_content/NBTBooks",
       "RelativePath": "lib/bootstrap/dist/js/bootstrap.esm.min.js",
       "AssetKind": "All",
@@ -1537,10 +1537,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js"
     },
     {
-      "Identity": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map",
+      "Identity": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map",
       "SourceId": "NBTBooks",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\",
+      "ContentRoot": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\",
       "BasePath": "_content/NBTBooks",
       "RelativePath": "lib/bootstrap/dist/js/bootstrap.esm.min.js.map",
       "AssetKind": "All",
@@ -1556,10 +1556,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map"
     },
     {
-      "Identity": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
+      "Identity": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
       "SourceId": "NBTBooks",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\",
+      "ContentRoot": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\",
       "BasePath": "_content/NBTBooks",
       "RelativePath": "lib/bootstrap/dist/js/bootstrap.js",
       "AssetKind": "All",
@@ -1575,10 +1575,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js"
     },
     {
-      "Identity": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map",
+      "Identity": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map",
       "SourceId": "NBTBooks",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\",
+      "ContentRoot": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\",
       "BasePath": "_content/NBTBooks",
       "RelativePath": "lib/bootstrap/dist/js/bootstrap.js.map",
       "AssetKind": "All",
@@ -1594,10 +1594,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map"
     },
     {
-      "Identity": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js",
+      "Identity": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js",
       "SourceId": "NBTBooks",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\",
+      "ContentRoot": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\",
       "BasePath": "_content/NBTBooks",
       "RelativePath": "lib/bootstrap/dist/js/bootstrap.min.js",
       "AssetKind": "All",
@@ -1613,10 +1613,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js"
     },
     {
-      "Identity": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map",
+      "Identity": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map",
       "SourceId": "NBTBooks",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\",
+      "ContentRoot": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\",
       "BasePath": "_content/NBTBooks",
       "RelativePath": "lib/bootstrap/dist/js/bootstrap.min.js.map",
       "AssetKind": "All",
@@ -1632,10 +1632,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map"
     },
     {
-      "Identity": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\LICENSE",
+      "Identity": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\lib\\bootstrap\\LICENSE",
       "SourceId": "NBTBooks",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\",
+      "ContentRoot": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\",
       "BasePath": "_content/NBTBooks",
       "RelativePath": "lib/bootstrap/LICENSE",
       "AssetKind": "All",
@@ -1651,10 +1651,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\LICENSE"
     },
     {
-      "Identity": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\lib\\jquery\\dist\\jquery.js",
+      "Identity": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\lib\\jquery\\dist\\jquery.js",
       "SourceId": "NBTBooks",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\",
+      "ContentRoot": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\",
       "BasePath": "_content/NBTBooks",
       "RelativePath": "lib/jquery/dist/jquery.js",
       "AssetKind": "All",
@@ -1670,10 +1670,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\jquery\\dist\\jquery.js"
     },
     {
-      "Identity": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
+      "Identity": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
       "SourceId": "NBTBooks",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\",
+      "ContentRoot": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\",
       "BasePath": "_content/NBTBooks",
       "RelativePath": "lib/jquery/dist/jquery.min.js",
       "AssetKind": "All",
@@ -1689,10 +1689,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\jquery\\dist\\jquery.min.js"
     },
     {
-      "Identity": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\lib\\jquery\\dist\\jquery.min.map",
+      "Identity": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\lib\\jquery\\dist\\jquery.min.map",
       "SourceId": "NBTBooks",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\",
+      "ContentRoot": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\",
       "BasePath": "_content/NBTBooks",
       "RelativePath": "lib/jquery/dist/jquery.min.map",
       "AssetKind": "All",
@@ -1708,10 +1708,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\jquery\\dist\\jquery.min.map"
     },
     {
-      "Identity": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\lib\\jquery\\LICENSE.txt",
+      "Identity": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\lib\\jquery\\LICENSE.txt",
       "SourceId": "NBTBooks",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\",
+      "ContentRoot": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\",
       "BasePath": "_content/NBTBooks",
       "RelativePath": "lib/jquery/LICENSE.txt",
       "AssetKind": "All",
@@ -1727,10 +1727,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\jquery\\LICENSE.txt"
     },
     {
-      "Identity": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+      "Identity": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
       "SourceId": "NBTBooks",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\",
+      "ContentRoot": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\",
       "BasePath": "_content/NBTBooks",
       "RelativePath": "lib/jquery-validation/dist/additional-methods.js",
       "AssetKind": "All",
@@ -1746,10 +1746,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js"
     },
     {
-      "Identity": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
+      "Identity": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
       "SourceId": "NBTBooks",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\",
+      "ContentRoot": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\",
       "BasePath": "_content/NBTBooks",
       "RelativePath": "lib/jquery-validation/dist/additional-methods.min.js",
       "AssetKind": "All",
@@ -1765,10 +1765,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js"
     },
     {
-      "Identity": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+      "Identity": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
       "SourceId": "NBTBooks",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\",
+      "ContentRoot": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\",
       "BasePath": "_content/NBTBooks",
       "RelativePath": "lib/jquery-validation/dist/jquery.validate.js",
       "AssetKind": "All",
@@ -1784,10 +1784,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js"
     },
     {
-      "Identity": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+      "Identity": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
       "SourceId": "NBTBooks",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\",
+      "ContentRoot": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\",
       "BasePath": "_content/NBTBooks",
       "RelativePath": "lib/jquery-validation/dist/jquery.validate.min.js",
       "AssetKind": "All",
@@ -1803,10 +1803,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js"
     },
     {
-      "Identity": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\lib\\jquery-validation\\LICENSE.md",
+      "Identity": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\lib\\jquery-validation\\LICENSE.md",
       "SourceId": "NBTBooks",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\",
+      "ContentRoot": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\",
       "BasePath": "_content/NBTBooks",
       "RelativePath": "lib/jquery-validation/LICENSE.md",
       "AssetKind": "All",
@@ -1822,10 +1822,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\jquery-validation\\LICENSE.md"
     },
     {
-      "Identity": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js",
+      "Identity": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js",
       "SourceId": "NBTBooks",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\",
+      "ContentRoot": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\",
       "BasePath": "_content/NBTBooks",
       "RelativePath": "lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js",
       "AssetKind": "All",
@@ -1841,10 +1841,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js"
     },
     {
-      "Identity": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js",
+      "Identity": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js",
       "SourceId": "NBTBooks",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\",
+      "ContentRoot": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\",
       "BasePath": "_content/NBTBooks",
       "RelativePath": "lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js",
       "AssetKind": "All",
@@ -1860,10 +1860,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js"
     },
     {
-      "Identity": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt",
+      "Identity": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt",
       "SourceId": "NBTBooks",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Tốt Nghiệp\\NBTBooks\\NBTBooks\\wwwroot\\",
+      "ContentRoot": "D:\\WebbansachNBTBOOKS\\NBTBooks\\NBTBooks\\wwwroot\\",
       "BasePath": "_content/NBTBooks",
       "RelativePath": "lib/jquery-validation-unobtrusive/LICENSE.txt",
       "AssetKind": "All",

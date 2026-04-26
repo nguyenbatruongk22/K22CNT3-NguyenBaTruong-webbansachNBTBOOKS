@@ -22,6 +22,7 @@ namespace NBTBooks.Models
         // Nếu ông làm đủ 11 bảng thì thêm nốt các bảng này:
         public DbSet<Banner> Banners { get; set; }
         // public DbSet<Role> Roles { get; set; } // Nếu có model Role
+        public DbSet<CartItem> CartItems { get; set; }
     }
 
     // --- MODEL: USER ---
@@ -58,6 +59,7 @@ namespace NBTBooks.Models
         public string? Title { get; set; }
         public int? Price { get; set; }
         public int? Quantity { get; set; }
+        
 
         // ĐÃ XÓA 2 DÒNG DBSET SAI LẦM Ở ĐÂY
     }

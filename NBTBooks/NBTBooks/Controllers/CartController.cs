@@ -44,7 +44,7 @@ namespace NBTBooks.Controllers
             return View(cart);
         }
 
-        // 4. THÊM VÀO GIỎ (GIỮ NGUYÊN THÔNG BÁO)
+        // 4. THÊM VÀO GIỎ (ĐÃ BỔ SUNG LƯU DATABASE)
         public IActionResult AddToCart(int id)
         {
             var cart = GetCartItems();
@@ -66,6 +66,33 @@ namespace NBTBooks.Controllers
                 }
             }
 
+            // --- LƯU VÀO BẢNG CARTITEMS TRONG SQL ---
+            try
+            {
+                // Kiểm tra xem sách này đã có trong DB của User này chưa (nếu đã đăng nhập)
+                // Lưu ý: Nếu chưa đăng nhập, UserId có thể để null hoặc lưu theo SessionId tùy bạn
+                var dbItem = _context.CartItems.FirstOrDefault(c => c.BookId == id);
+
+                if (dbItem != null)
+                {
+                    dbItem.Quantity++;
+                }
+                else
+                {
+                    _context.CartItems.Add(new CartItem
+                    {
+                        BookId = id,
+                        Quantity = 1
+                        // UserId = ... (Bổ sung nếu bạn có hệ thống Login)
+                    });
+                }
+                _context.SaveChanges();
+            }
+            catch (Exception ex)
+            {
+                // Ghi log lỗi nếu cần, nhưng không chặn luồng chạy của Web
+            }
+
             if (!string.IsNullOrEmpty(bookTitle))
             {
                 TempData["SuccessMessage"] = $"Đã thêm '{bookTitle}' vào giỏ hàng!";
@@ -84,7 +111,20 @@ namespace NBTBooks.Controllers
             if (item != null)
             {
                 item.Quantity += change;
-                if (item.Quantity <= 0) cart.Remove(item);
+                if (item.Quantity <= 0)
+                {
+                    cart.Remove(item);
+                    // Xóa trong DB
+                    var dbItem = _context.CartItems.FirstOrDefault(c => c.BookId == id);
+                    if (dbItem != null) _context.CartItems.Remove(dbItem);
+                }
+                else
+                {
+                    // Cập nhật trong DB
+                    var dbItem = _context.CartItems.FirstOrDefault(c => c.BookId == id);
+                    if (dbItem != null) dbItem.Quantity = item.Quantity;
+                }
+                _context.SaveChanges();
             }
 
             SaveCart(cart);
@@ -96,6 +136,15 @@ namespace NBTBooks.Controllers
         {
             var cart = GetCartItems();
             cart.RemoveAll(x => x.Book.Id == id);
+
+            // Xóa trong DB
+            var dbItem = _context.CartItems.FirstOrDefault(c => c.BookId == id);
+            if (dbItem != null)
+            {
+                _context.CartItems.Remove(dbItem);
+                _context.SaveChanges();
+            }
+
             SaveCart(cart);
             return RedirectToAction("Index");
         }
@@ -111,7 +160,7 @@ namespace NBTBooks.Controllers
             return View();
         }
 
-        // 8. XỬ LÝ ĐẶT HÀNG (BỔ SUNG LƯU DATABASE)
+        // 8. XỬ LÝ ĐẶT HÀNG (LƯU VÀO ORDERS VÀ ORDERITEMS)
         [HttpPost]
         public IActionResult ProcessCheckout(string fullName, string phone, string address, string paymentMethod)
         {
@@ -120,7 +169,6 @@ namespace NBTBooks.Controllers
 
             var total = cart.Sum(x => x.Book.Price * x.Quantity);
 
-            // --- ĐOẠN MỚI: LƯU VÀO SQL SERVER ---
             try
             {
                 var order = new Order
@@ -135,7 +183,7 @@ namespace NBTBooks.Controllers
                 };
 
                 _context.Orders.Add(order);
-                _context.SaveChanges(); // Lưu để lấy Id
+                _context.SaveChanges();
 
                 foreach (var item in cart)
                 {
@@ -149,15 +197,15 @@ namespace NBTBooks.Controllers
                     };
                     _context.OrderItems.Add(orderItem);
                 }
+
+                // XÓA GIỎ HÀNG TRONG DB SAU KHI ĐẶT HÀNG THÀNH CÔNG
+                var dbCartItems = _context.CartItems.ToList();
+                _context.CartItems.RemoveRange(dbCartItems);
+
                 _context.SaveChanges();
             }
-            catch (Exception)
-            {
-                // Có thể thêm log lỗi ở đây nếu cần
-            }
-            // --- KẾT THÚC ĐOẠN LƯU ---
+            catch (Exception) { }
 
-            // GIỮ NGUYÊN LOGIC HIỂN THỊ CŨ
             ViewBag.FullName = fullName;
             ViewBag.Total = total;
             ViewBag.Phone = phone;

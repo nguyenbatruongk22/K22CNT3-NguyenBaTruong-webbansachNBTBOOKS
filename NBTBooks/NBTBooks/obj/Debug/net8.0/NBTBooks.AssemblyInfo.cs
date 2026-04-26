@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("NBTBooks")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b40f22bd3f83352100c107d775fbf09cdedf0898")]
 [assembly: System.Reflection.AssemblyProductAttribute("NBTBooks")]
 [assembly: System.Reflection.AssemblyTitleAttribute("NBTBooks")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
